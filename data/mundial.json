@@ -1,43 +1,43 @@
 {
   "id": "mundial",
   "nome": "Mundial DPS 2026",
-  "atualizado_em": "2026-11-23",
+  "atualizado_em": "2026-11-29",
   "fonte_dados": "Formula Game Companion (pontos) e controle de punições da liga",
   "pilotos": [
     {
       "nome": "Arthur Tuta",
       "grupo": "A",
       "equipe": "Katchau Racing Team",
-      "pts": 376,
+      "pts": 391,
       "pun": 0
     },
     {
       "nome": "Fabinho Luz",
       "grupo": "A",
       "equipe": "AW Racing Team",
-      "pts": 334,
+      "pts": 361,
       "pun": 0
     },
     {
       "nome": "Gabriel Arruda",
       "grupo": "C",
       "equipe": "Old is Cool",
-      "pts": 304,
+      "pts": 311,
       "pun": -21
-    },
-    {
-      "nome": "Marck Bauer",
-      "grupo": "A",
-      "equipe": "Old is Cool",
-      "pts": 298,
-      "pun": 0
     },
     {
       "nome": "Marcelo",
       "grupo": "B",
       "equipe": "Retired Team F1",
-      "pts": 290,
+      "pts": 310,
       "pun": -16
+    },
+    {
+      "nome": "Marck Bauer",
+      "grupo": "A",
+      "equipe": "Old is Cool",
+      "pts": 309,
+      "pun": 0
     },
     {
       "nome": "Cesar Jones",
@@ -50,21 +50,35 @@
       "nome": "Marcos Paulo",
       "grupo": "B",
       "equipe": "Papaya & Green Racing",
-      "pts": 270,
+      "pts": 273,
       "pun": -36
     },
     {
       "nome": "Leo Fernandes",
       "grupo": "B",
       "equipe": "Katchau Racing Team",
-      "pts": 247,
+      "pts": 273,
       "pun": -29
     },
     {
       "nome": "Cleisson",
       "grupo": "B",
       "equipe": "Old is Cool",
-      "pts": 239,
+      "pts": 259,
+      "pun": -10
+    },
+    {
+      "nome": "Gustavo Gallo",
+      "grupo": "A",
+      "equipe": "Papaya & Green Racing",
+      "pts": 248,
+      "pun": -10
+    },
+    {
+      "nome": "Lucas Bueno",
+      "grupo": "C",
+      "equipe": "Katchau Racing Team",
+      "pts": 248,
       "pun": -10
     },
     {
@@ -75,59 +89,45 @@
       "pun": -16
     },
     {
-      "nome": "Lucas Bueno",
-      "grupo": "C",
-      "equipe": "Katchau Racing Team",
-      "pts": 232,
-      "pun": -10
+      "nome": "Thiago Diniz",
+      "grupo": "D",
+      "equipe": "Papaya & Green Racing",
+      "pts": 233,
+      "pun": 0
     },
     {
       "nome": "Jo Caiana",
       "grupo": "C",
       "equipe": "Papaya & Green Racing",
-      "pts": 226,
+      "pts": 232,
       "pun": 0
     },
     {
       "nome": "Pereira",
       "grupo": "D",
       "equipe": "Old is Cool",
-      "pts": 224,
+      "pts": 232,
       "pun": -5
-    },
-    {
-      "nome": "Gustavo Gallo",
-      "grupo": "A",
-      "equipe": "Papaya & Green Racing",
-      "pts": 217,
-      "pun": -10
-    },
-    {
-      "nome": "Thiago Diniz",
-      "grupo": "D",
-      "equipe": "Papaya & Green Racing",
-      "pts": 211,
-      "pun": 0
     },
     {
       "nome": "Renato TVR",
       "grupo": "B",
       "equipe": "AW Racing Team",
-      "pts": 191,
+      "pts": 212,
       "pun": -12
     },
     {
       "nome": "Fabio RGP",
       "grupo": "D",
       "equipe": "AW Racing Team",
-      "pts": 124,
+      "pts": 137,
       "pun": 0
     },
     {
       "nome": "Gustavo Moura",
       "grupo": "D",
       "equipe": "Katchau Racing Team",
-      "pts": 108,
+      "pts": 125,
       "pun": -15
     },
     {
@@ -148,27 +148,27 @@
   "construtores": [
     {
       "equipe": "Old is Cool",
-      "pts": 1036,
+      "pts": 1082,
       "pun": -36
     },
     {
       "equipe": "Katchau Racing Team",
-      "pts": 940,
+      "pts": 1014,
       "pun": -54
     },
     {
       "equipe": "Papaya & Green Racing",
-      "pts": 917,
+      "pts": 979,
       "pun": -46
     },
     {
       "equipe": "Retired Team F1",
-      "pts": 814,
+      "pts": 834,
       "pun": -57
     },
     {
       "equipe": "AW Racing Team",
-      "pts": 724,
+      "pts": 792,
       "pun": -27
     }
   ],
@@ -357,7 +357,7 @@
         "sprint",
         "cpd"
       ],
-      "status": "proxima",
+      "status": "realizada",
       "observacao": "Trocada com Las Vegas por causa de um bug no jogo."
     },
     {
@@ -368,7 +368,7 @@
       "tipos": [
         "surpresa"
       ],
-      "status": "futura"
+      "status": "proxima"
     },
     {
       "n": 24,
