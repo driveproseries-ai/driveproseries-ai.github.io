@@ -1,5 +1,95 @@
 [
  {
+  "id": "frD0GjuC83o",
+  "data": "2026-11-30",
+  "campeonato": "mundial",
+  "etapa": 22,
+  "titulo": "MUNDIAL DRIVE PRO SERIES 2026 - T6 - E22 - GP DE MIAMI- NARRAÇÃO: RON BAUER",
+  "gp": "GP de Miami",
+  "narracao": "Ron Bauer"
+ },
+ {
+  "id": "wT44LDa6krc",
+  "data": "2026-11-26",
+  "campeonato": "mc1t20",
+  "etapa": 3,
+  "titulo": "DRIVE PRO SERIES - MODO CARREIRA - T19 - E3 - GP DA INGLATERRA  - NARRAÇÃO: RON BAUER",
+  "gp": "GP da Inglaterra",
+  "narracao": "Ron Bauer"
+ },
+ {
+  "id": "GhOW38jsXto",
+  "data": "2026-11-25",
+  "campeonato": "elite",
+  "etapa": 22,
+  "titulo": "MUNDIAL DRIVE PRO SERIES 2026 - T6 - E22  - GP DE LAS VEGAS - NARRAÇÃO: RON BAUER",
+  "gp": "GP de Las Vegas",
+  "narracao": "Ron Bauer"
+ },
+ {
+  "id": "Pi3n-J9VPRI",
+  "data": "2026-11-23",
+  "campeonato": "mundial",
+  "etapa": 21,
+  "titulo": "MUNDIAL DRIVE PRO SERIES 2026 - T6 - E21.2 - GP DO BRASIL 2.0 - NARRAÇÃO: RON BAUER",
+  "gp": "GP do Brasil 2.0",
+  "narracao": "Ron Bauer"
+ },
+ {
+  "id": "kLa5bbtYEro",
+  "data": "2026-11-19",
+  "campeonato": "mc1t20",
+  "etapa": 2,
+  "titulo": "DRIVE PRO SERIES - MODO CARREIRA - T19 - E2 - GP DE BARCELONA - NARRAÇÃO: RON BAUER",
+  "gp": "GP de Barcelona",
+  "narracao": "Ron Bauer"
+ },
+ {
+  "id": "eBS3kVajQEs",
+  "data": "2026-11-16",
+  "campeonato": "mundial",
+  "etapa": 21,
+  "titulo": "MUNDIAL DRIVE PRO SERIES 2026 - T6 - E21  - GP DO BRASIL - NARRAÇÃO: RON BAUER",
+  "gp": "GP do Brasil (corrida anulada)",
+  "narracao": "Ron Bauer"
+ },
+ {
+  "id": "G14_-Rl0BzQ",
+  "data": "2026-11-12",
+  "campeonato": "mc1t20",
+  "etapa": 1,
+  "titulo": "DRIVE PRO SERIES - MODO CARREIRA - T19 - E1 - GP DA ÁUSTRIA - NARRAÇÃO: RON BAUER",
+  "gp": "GP da Áustria",
+  "narracao": "Ron Bauer"
+ },
+ {
+  "id": "5PKIOnmBgYs",
+  "data": "2026-11-11",
+  "campeonato": "elite",
+  "etapa": 21,
+  "titulo": "MUNDIAL DRIVE PRO SERIES ELITE 2026 - T2 - E21 - GP DO BRASIL - NARRAÇÃO: RON BAUER",
+  "gp": "GP do Brasil",
+  "narracao": "Ron Bauer"
+ },
+ {
+  "id": "5NlZUCpoVJY",
+  "data": "2026-11-04",
+  "campeonato": "elite",
+  "etapa": 20,
+  "titulo": "MUNDIAL DRIVE PRO SERIES ELITE 2026 - T2 - E20 - GP DO MÉXICO - NARRAÇÃO: RON BAUER",
+  "gp": "GP do México",
+  "narracao": "Ron Bauer"
+ },
+ {
+  "id": "0BOPNSKJ7YU",
+  "data": "2026-11-02",
+  "campeonato": "mundial",
+  "etapa": 20,
+  "titulo": "MUNDIAL DRIVE PRO SERIES 2026 - T6 - E20  - GP DO MÉXICO - NARRAÇÃO: RON BAUER",
+  "gp": "GP do México",
+  "narracao": "Ron Bauer"
+ },
+ {
   "id": "aIbCpyqiHhU",
   "data": "2026-10-28",
   "campeonato": "elite",
