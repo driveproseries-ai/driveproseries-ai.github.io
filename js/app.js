@@ -706,9 +706,11 @@
           return new Promise(function (ok, bad) {
             var x = new XMLHttpRequest(); x.open("PUT", r.uri);
             x.setRequestHeader("Content-Type", file.type);
-            x.upload.onprogress = function (e) { if (e.lengthComputable) { var pc = Math.round(e.loaded * 100 / e.total); barra.firstChild.style.width = pc + "%"; aviso("Enviando o vídeo: " + pc + "%. Não feche a página."); } };
+            var cheio = false;
+            x.upload.onprogress = function (e) { if (e.lengthComputable) { if (e.loaded >= e.total) cheio = true; var pc = Math.round(e.loaded * 100 / e.total); barra.firstChild.style.width = pc + "%"; aviso("Enviando o vídeo: " + pc + "%. Não feche a página."); } };
             x.onload = function () { (x.status >= 200 && x.status < 300) ? ok(r) : bad(new Error("O Drive recusou o vídeo (" + x.status + ").")); };
-            x.onerror = function () { bad(new Error("A conexão caiu durante o envio do vídeo.")); };
+            /* Se todos os bytes já tinham saído e só a resposta do Drive se perdeu, segue para "concluir": o script confere no Drive se o vídeo chegou. */
+            x.onerror = function () { cheio ? ok(r) : bad(new Error("A conexão caiu durante o envio do vídeo.")); };
             x.send(file);
           });
         }).then(function (r) {
