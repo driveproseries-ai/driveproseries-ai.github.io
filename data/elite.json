@@ -1,7 +1,7 @@
 {
   "id": "elite",
   "nome": "Mundial DPS Elite 2026",
-  "atualizado_em": "2026-12-01",
+  "atualizado_em": "2026-12-02",
   "fonte_dados": "Formula Game Companion (pontos) e controle de punições da liga",
   "pilotos": [
     {
@@ -10,13 +10,6 @@
       "equipe": "DPS - Drama, Punição e Sofrimento",
       "pts": 397,
       "pun": 0
-    },
-    {
-      "nome": "Gustavo Ferreira",
-      "grupo": "A",
-      "equipe": "Fúria do Asfalto",
-      "pts": 368,
-      "pun": -6
     },
     {
       "nome": "Matheus Gregório",
@@ -47,18 +40,18 @@
       "pun": 0
     },
     {
-      "nome": "Robinho",
-      "grupo": "D",
-      "equipe": "Papayas Verdes F1 Team",
-      "pts": 282,
-      "pun": -16
-    },
-    {
       "nome": "Welk",
       "grupo": "B",
       "equipe": "DPS - Drama, Punição e Sofrimento",
       "pts": 277,
       "pun": 0
+    },
+    {
+      "nome": "Robinho",
+      "grupo": "D",
+      "equipe": "Papayas Verdes F1 Team",
+      "pts": 282,
+      "pun": -16
     },
     {
       "nome": "Bruno Fernandes",
@@ -110,18 +103,18 @@
       "pun": -6
     },
     {
-      "nome": "Rafa Marques",
-      "grupo": "C",
-      "equipe": "Papayas Verdes F1 Team",
-      "pts": 153,
-      "pun": -10
-    },
-    {
       "nome": "Arthur Tuta",
       "grupo": "B",
       "equipe": "Simas Turbo",
       "pts": 146,
       "pun": 0
+    },
+    {
+      "nome": "Rafa Marques",
+      "grupo": "C",
+      "equipe": "Papayas Verdes F1 Team",
+      "pts": 153,
+      "pun": -10
     },
     {
       "nome": "Ricardo Garcia",
@@ -378,5 +371,6 @@
       "status": "proxima",
       "observacao": "Última etapa da temporada, sem lastro."
     }
-  ]
+  ],
+  "punicoes_aplicadas": true
 }

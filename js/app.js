@@ -56,6 +56,8 @@
   function campNome(id) { var c = S.camps.filter(function (x) { return x.id === id; })[0]; return c ? c.curto : ""; }
   function real(p) { return (p.pts || 0) + (p.pun || 0); }
   function ordenarFGC(lista) { return lista.slice().sort(function (a, b) { return (b.pts || 0) - (a.pts || 0); }); }
+  function ordTab(d) { return d.punicoes_aplicadas ? ordenar(d.pilotos) : ordenarFGC(d.pilotos); }
+  function ptTab(d, p) { return d.punicoes_aplicadas ? real(p) : (p.pts || 0); }
   function ordenar(lista) { return lista.slice().sort(function (a, b) { return real(b) - real(a) || b.pts - a.pts; }); }
 
   /* ---------- estrutura ---------- */
@@ -113,20 +115,20 @@
 
   /* ---------- blocos ---------- */
   function torre(c, n) {
-    var l = ordenarFGC(c.dados.pilotos).slice(0, n || 10);
+    var l = ordTab(c.dados).slice(0, n || 10);
     if (!l.length) return '<div class="vazio">Sem pilotos cadastrados.</div>';
-    return '<ol>' + l.map(function (p, i) { return '<li><span class="pos">' + (i + 1) + '</span><span class="gr" title="Grupo ' + esc(p.grupo || "") + '">' + esc(p.grupo || "–") + '</span><span class="nm">' + esc(p.nome) + '</span><span class="pt">' + p.pts + "</span></li>"; }).join("") + "</ol>";
+    return '<ol>' + l.map(function (p, i) { return '<li><span class="pos">' + (i + 1) + '</span><span class="gr" title="Grupo ' + esc(p.grupo || "") + '">' + esc(p.grupo || "–") + '</span><span class="nm">' + esc(p.nome) + '</span><span class="pt">' + ptTab(c.dados, p) + "</span></li>"; }).join("") + "</ol>";
   }
   function duelo(c) {
-    var l = ordenarFGC(c.dados.pilotos).filter(function (p) { return (p.pts || 0) > 0; }).slice(0, 8), best = null;
-    for (var i = 0; i + 1 < l.length; i++) { var g = (l[i].pts || 0) - (l[i + 1].pts || 0); if (!best || g < best.g) best = { i: i, g: g, a: l[i], b: l[i + 1] }; }
+    var l = ordTab(c.dados).filter(function (p) { return ptTab(c.dados, p) > 0; }).slice(0, 8), best = null;
+    for (var i = 0; i + 1 < l.length; i++) { var g = ptTab(c.dados, l[i]) - ptTab(c.dados, l[i + 1]); if (!best || g < best.g) best = { i: i, g: g, a: l[i], b: l[i + 1] }; }
     return best;
   }
   function blocoDestaques(ctx) {
     var itens = [];
     S.camps.slice(0, 2).forEach(function (c) {
       var d = duelo(c), e = proximaEtapa(c);
-      if (d && e) itens.push('<article class="dst" style="--c:' + c.cor + '"><span class="selo" style="--c:' + c.cor + '">' + esc(c.curto) + '</span> <span class="meta">Duelo da semana</span><h3>' + esc(d.a.nome) + " × " + esc(d.b.nome) + "</h3><p>" + (d.i + 1) + "º e " + (d.i + 2) + "º na tabela, separados por " + (d.g === 1 ? "1 ponto" : d.g + " pontos") + " (" + (d.a.pts || 0) + " a " + (d.b.pts || 0) + "). A resposta vem em " + esc(e.pista) + ", " + esc(fmtData(e.data, true)) + (e.hora ? ", " + esc(e.hora) : "") + ".</p></article>");
+      if (d && e) itens.push('<article class="dst" style="--c:' + c.cor + '"><span class="selo" style="--c:' + c.cor + '">' + esc(c.curto) + '</span> <span class="meta">Duelo da semana</span><h3>' + esc(d.a.nome) + " × " + esc(d.b.nome) + "</h3><p>" + (d.i + 1) + "º e " + (d.i + 2) + "º na tabela, separados por " + (d.g === 1 ? "1 ponto" : d.g + " pontos") + " (" + ptTab(c.dados, d.a) + " a " + ptTab(c.dados, d.b) + "). A resposta vem em " + esc(e.pista) + ", " + esc(fmtData(e.data, true)) + (e.hora ? ", " + esc(e.hora) : "") + ".</p></article>");
       var ult = ctx.noticias.filter(function (n) { return n.campeonato === c.id && n.tipo === "corrida" && n.destaque; })[0];
       if (ult) itens.push('<article class="dst" style="--c:' + c.cor + '"><span class="selo" style="--c:' + c.cor + '">' + esc(c.curto) + '</span> <span class="meta">Piloto da etapa</span><h3>' + esc(ult.destaque.piloto) + "</h3><p>" + esc(ult.destaque.motivo || "") + ' <a href="' + urlMateria(ult.id) + '">Ler a matéria</a></p></article>');
     });
@@ -273,8 +275,8 @@
         $("#sub").innerHTML = '<div class="abas sub">' + VIS.map(function (v) { return '<button type="button" data-v="' + v[0] + '" aria-pressed="' + (v[0] === vis) + '">' + v[1] + "</button>"; }).join("") + "</div>";
         var out = "";
         if (vis === "geral") {
-          var l = ordenarFGC(d.pilotos);
-          out = l.length ? '<div class="rolagem"><table><thead><tr><th>Pos</th><th>Piloto</th><th>Grupo</th><th>Equipe</th><th class="n">Pontos</th><th class="n">Punições</th></tr></thead><tbody>' + l.map(function (p, i) { return '<tr><td class="p">' + (i + 1) + "</td><td><strong>" + esc(p.nome) + "</strong></td><td>" + esc(p.grupo || "–") + "</td><td>" + esc(p.equipe || "–") + '</td><td class="n"><strong>' + p.pts + '</strong></td><td class="n ' + (p.pun ? "neg" : "") + '">' + (p.pun || "–") + "</td></tr>"; }).join("") + "</tbody></table></div>" : vazio("Sem pilotos", "A tabela aparece depois da primeira etapa lançada.");
+          var l = ordTab(d), ap = !!d.punicoes_aplicadas;
+          out = l.length ? '<div class="rolagem"><table><thead><tr><th>Pos</th><th>Piloto</th><th>Grupo</th><th>Equipe</th><th class="n">Pontos</th><th class="n">Punições</th>' + (ap ? '<th class="n">Total</th>' : "") + '</tr></thead><tbody>' + l.map(function (p, i) { return '<tr><td class="p">' + (i + 1) + "</td><td><strong>" + esc(p.nome) + "</strong></td><td>" + esc(p.grupo || "–") + "</td><td>" + esc(p.equipe || "–") + '</td><td class="n"><strong>' + p.pts + '</strong></td><td class="n ' + (p.pun ? "neg" : "") + '">' + (p.pun || "–") + "</td>" + (ap ? '<td class="n"><strong>' + real(p) + "</strong></td>" : "") + "</tr>"; }).join("") + "</tbody></table></div>" : vazio("Sem pilotos", "A tabela aparece depois da primeira etapa lançada.");
         } else if (vis === "grupos") {
           var gs = {}; d.pilotos.forEach(function (p) { var g = p.grupo || "–"; (gs[g] = gs[g] || []).push(p); });
           var ks = Object.keys(gs).sort();
@@ -290,7 +292,7 @@
             return "<section><h3>Grupo " + esc(g) + '</h3><div class="rolagem"><table style="min-width:0"><thead><tr><th>Pos</th><th>Equipe</th><th class="n">Pts</th></tr></thead><tbody>' + cg[g].map(function (t, i) { return '<tr><td class="p">' + (i + 1) + "</td><td>" + esc(t.equipe) + '</td><td class="n"><strong>' + real(t) + "</strong></td></tr>"; }).join("") + "</tbody></table></div></section>";
           }).join("") + "</div>";
         }
-        $("#tb").innerHTML = out + '<p class="nota">' + (vis === "geral" ? "Pontos oficiais do Formula Game Companion. As punições são descontadas na última etapa, conforme o regulamento (item 12.9)." : vis === "grupos" ? "Classificação dos grupos: pontos do FGC menos punições." : "Construtores: pontos do FGC menos as punições dos pilotos titulares.") + "</p>";
+        $("#tb").innerHTML = out + '<p class="nota">' + (vis === "geral" ? (d.punicoes_aplicadas ? "Pontos do Formula Game Companion mais as punições (item 12.9): a classificação já considera o total, com as punições descontadas." : "Pontos oficiais do Formula Game Companion. As punições são descontadas na última etapa, conforme o regulamento (item 12.9).") : vis === "grupos" ? "Classificação dos grupos: pontos do FGC menos punições." : "Construtores: pontos do FGC menos as punições dos pilotos titulares.") + "</p>";
       }
       var ab = abasCamp(cur, function (id) { cur = id; desenha(); });
       $("#ab").appendChild(ab);
@@ -512,7 +514,8 @@
         var prox = proximaEtapa(c), igual = prox && (prox.tipos || []).indexOf("desempenho_igual") >= 0;
         var semLastro = prox && (L.sem_lastro || []).indexOf(prox.pista) >= 0;
         var h = "";
-        if (prox) h += '<div class="aviso" style="margin:14px 0"><strong>Próxima etapa: ' + esc(prox.pista) + (prox.n ? " (etapa " + prox.n + ")" : "") + "</strong>" + (prox.data ? " · " + esc(fmtData(prox.data, true)) : "") + (igual ? "<br>Etapa de desempenho igual: todos usam o mesmo desempenho." : "") + (semLastro ? "<br>Etapa sem lastro: todos correm com o desempenho igual." : "") + "</div>";
+        if (prox) h += '<div class="aviso" style="margin:14px 0"><strong>Próxima etapa: ' + esc(prox.pista) + (prox.n ? " (etapa " + prox.n + ")" : "") + "</strong>" + (prox.data ? " · " + esc(fmtData(prox.data, true)) : "") + (semLastro ? "<br>Última etapa da temporada: não há lastro. Todos correm com o desempenho igual." : (igual ? "<br>Etapa de desempenho igual: todos usam o mesmo desempenho." : "")) + "</div>";
+        if (semLastro) h += '<h3 style="margin:18px 0 8px">Ordem do lastro</h3><ol class="ordem-lastro">' + pil.map(function (p) { return "<li>" + esc(p.nome) + "</li>"; }).join("") + "</ol>";
         if (!igual && !semLastro) {
           if (pil.length > ordem.length * 2) h += '<div class="aviso erro">Há mais pilotos do que vagas nos carros. Confira a lista.</div>';
           var temExtra = pil.some(function (p) { return p.extra; });
