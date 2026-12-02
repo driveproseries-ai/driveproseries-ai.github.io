@@ -10,7 +10,7 @@ Precisa do Microsoft Edge ou Google Chrome instalado (usa o modo headless).
 import functools, http.server, os, re, shutil, socketserver, subprocess, sys, threading
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PAGINAS = ["index.html", "sobre.html", "regulamento.html", "tabelas.html", "calendario.html", "jornal.html",
+PAGINAS = ["index.html", "sobre.html", "regulamento.html", "regulamento-mc.html", "tabelas.html", "calendario.html", "jornal.html",
            "f1.html", "halldafama.html", "estatisticas.html", "incidentes.html", "lastro.html", "videos.html",
            "privacidade.html", "contato.html", "inscricoes.html"]
 BLOCOS = [("div", "topo"), ("main", "app"), ("div", "rodape")]

@@ -133,7 +133,7 @@ for n in noticias:
         escrever(os.path.join(raiz, "m", n["id"] + ".html"), pagina(n))
 
 # ---------- sitemap ----------
-fixas = ["index.html", "jornal.html", "tabelas.html", "calendario.html", "lastro.html", "regulamento.html",
+fixas = ["index.html", "jornal.html", "tabelas.html", "calendario.html", "lastro.html", "regulamento.html", "regulamento-mc.html",
          "inscricoes.html", "contato.html", "f1.html", "estatisticas.html", "halldafama.html",
          "incidentes.html", "sorteio.html", "videos.html", "avisos.html", "sobre.html", "privacidade.html"]
 urls = []

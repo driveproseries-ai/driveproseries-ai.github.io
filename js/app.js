@@ -74,7 +74,7 @@
   }
 
   var MENU = [["index.html", "Início", "home"], ["jornal.html", "Jornal DPS", "jornal"], ["tabelas.html", "Tabelas", "tabelas"], ["calendario.html", "Próximas etapas", "calendario"], ["lastro.html", "Lastro", "lastro"], ["regulamento.html", "Regulamento 2027", "regulamento"], ["inscricoes.html", "Inscrições 2027", "inscricoes"], ["sobre.html", "Sobre", "sobre"], ["contato.html", "Fale conosco", "contato"]];
-  var MAIS = [["f1.html", "F1 real", "f1"], ["estatisticas.html", "Estatísticas", "estatisticas"], ["halldafama.html", "Hall da Fama", "halldafama"], ["videos.html", "Replays", "videos"], ["avisos.html", "Receber avisos", "avisos"], ["incidentes.html", "Decisões de incidentes", "incidentes"], ["sorteio.html", "Sorteio 2027", "sorteio"], ["pedido.html", "Pedido de análise", "pedido"]];
+  var MAIS = [["f1.html", "F1 real", "f1"], ["estatisticas.html", "Estatísticas", "estatisticas"], ["halldafama.html", "Hall da Fama", "halldafama"], ["videos.html", "Replays", "videos"], ["avisos.html", "Receber avisos", "avisos"], ["regulamento-mc.html", "Regulamento Modo Carreira", "regulamentomc"], ["incidentes.html", "Decisões de incidentes", "incidentes"], ["sorteio.html", "Sorteio 2027", "sorteio"], ["pedido.html", "Pedido de análise", "pedido"]];
   function montarTopo(noticias) {
     var lnk = function (m) { return '<a href="' + m[0] + '"' + (m[2] === PAGE || ((PAGE === "materia" || PAGE === "materia-fixa") && m[2] === "jornal") ? ' aria-current="page"' : "") + ">" + m[1] + "</a>"; };
     var maisAtivo = MAIS.some(function (m) { return m[2] === PAGE; });
@@ -494,8 +494,15 @@
     regulamento: function () {
       var main = $("#app");
       main.innerHTML = '<div class="wrap"><h1>Regulamento 2027</h1><p class="meta">Regras do Mundial DPS 2027: grupos, duplas, calendário, lastro, pontuação e incidentes.</p>' +
-        '<p><a class="botao" href="regulamento/Regulamento_Mundial_DPS_2027.pdf" download>Baixar PDF</a> <a class="botao claro" href="regulamento/leitura-2027.html">Abrir em tela cheia</a></p>' +
+        '<p><a class="botao" href="regulamento/Regulamento_Mundial_DPS_2027.pdf" download>Baixar PDF</a> <a class="botao claro" href="regulamento/leitura-2027.html">Abrir em tela cheia</a> <a class="botao claro" href="regulamento-mc.html">Regulamento do Modo Carreira</a></p>' +
         '<iframe title="Regulamento Mundial DPS 2027" src="regulamento/leitura-2027.html" style="width:100%;height:80vh;min-height:480px;border:1px solid var(--linha,#ccc);border-radius:6px;background:#0a0a0c" loading="lazy"></iframe></div>';
+    },
+
+    regulamentomc: function () {
+      var main = $("#app");
+      main.innerHTML = '<div class="wrap"><h1>Regulamento do Modo Carreira</h1><p class="meta">Regras do Modo Carreira da Drive Pro Series: equipes e grupos, orçamento, pontuação, incidentes e punições.</p>' +
+        '<p><a class="botao" href="regulamento/Regulamento_Modo_Carreira.pdf" download>Baixar PDF</a> <a class="botao claro" href="regulamento/leitura-mc.html">Abrir em tela cheia</a></p>' +
+        '<iframe title="Regulamento do Modo Carreira" src="regulamento/leitura-mc.html" style="width:100%;height:80vh;min-height:480px;border:1px solid var(--linha,#ccc);border-radius:6px;background:#0a0a0c" loading="lazy"></iframe></div>';
     },
 
     lastro: function (ctx) {
