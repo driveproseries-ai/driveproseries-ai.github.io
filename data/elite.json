@@ -1,21 +1,21 @@
 {
   "id": "elite",
   "nome": "Mundial DPS Elite 2026",
-  "atualizado_em": "2026-11-24",
+  "atualizado_em": "2026-12-01",
   "fonte_dados": "Formula Game Companion (pontos) e controle de punições da liga",
   "pilotos": [
     {
       "nome": "Daniel Requena",
       "grupo": "A",
       "equipe": "DPS - Drama, Punição e Sofrimento",
-      "pts": 380,
+      "pts": 397,
       "pun": 0
     },
     {
       "nome": "Gustavo Ferreira",
       "grupo": "A",
       "equipe": "Fúria do Asfalto",
-      "pts": 354,
+      "pts": 368,
       "pun": -6
     },
     {
@@ -29,36 +29,43 @@
       "nome": "Thulio Mendes",
       "grupo": "B",
       "equipe": "Myeggsleft Racing Team",
-      "pts": 286,
+      "pts": 299,
       "pun": 0
     },
     {
       "nome": "Jefferson Marchi",
       "grupo": "A",
       "equipe": "Myeggsleft Racing Team",
-      "pts": 273,
+      "pts": 298,
       "pun": 0
     },
     {
       "nome": "Leo Oliveira",
       "grupo": "C",
       "equipe": "DPS - Drama, Punição e Sofrimento",
-      "pts": 268,
-      "pun": 0
-    },
-    {
-      "nome": "Welk",
-      "grupo": "B",
-      "equipe": "DPS - Drama, Punição e Sofrimento",
-      "pts": 265,
+      "pts": 284,
       "pun": 0
     },
     {
       "nome": "Robinho",
       "grupo": "D",
       "equipe": "Papayas Verdes F1 Team",
-      "pts": 260,
+      "pts": 282,
       "pun": -16
+    },
+    {
+      "nome": "Welk",
+      "grupo": "B",
+      "equipe": "DPS - Drama, Punição e Sofrimento",
+      "pts": 277,
+      "pun": 0
+    },
+    {
+      "nome": "Bruno Fernandes",
+      "grupo": "C",
+      "equipe": "Simas Turbo",
+      "pts": 245,
+      "pun": -10
     },
     {
       "nome": "Menezes",
@@ -89,14 +96,7 @@
       "pun": 0
     },
     {
-      "nome": "Bruno Fernandes",
-      "grupo": "C",
-      "equipe": "Simas Turbo",
-      "pts": 225,
-      "pun": -10
-    },
-    {
-      "nome": "Marco Meireles",
+      "nome": "Meirelles",
       "grupo": "D",
       "equipe": "Simas Turbo",
       "pts": 192,
@@ -120,7 +120,7 @@
       "nome": "Arthur Tuta",
       "grupo": "B",
       "equipe": "Simas Turbo",
-      "pts": 131,
+      "pts": 146,
       "pun": 0
     },
     {
@@ -148,27 +148,27 @@
   "construtores": [
     {
       "equipe": "DPS - Drama, Punição e Sofrimento",
-      "pts": 1144,
+      "pts": 1189,
       "pun": 0
     },
     {
       "equipe": "Myeggsleft Racing Team",
-      "pts": 1051,
+      "pts": 1089,
       "pun": -14
     },
     {
       "equipe": "Papayas Verdes F1 Team",
-      "pts": 896,
+      "pts": 918,
       "pun": -38
     },
     {
       "equipe": "Simas Turbo",
-      "pts": 869,
+      "pts": 904,
       "pun": -10
     },
     {
       "equipe": "Fúria do Asfalto",
-      "pts": 661,
+      "pts": 675,
       "pun": -43
     }
   ],
@@ -364,7 +364,7 @@
       "data": "2026-12-01",
       "hora": "21:30",
       "tipos": [],
-      "status": "proxima"
+      "status": "realizada"
     },
     {
       "n": 24,
@@ -375,7 +375,7 @@
         "cpd",
         "desempenho_igual"
       ],
-      "status": "futura",
+      "status": "proxima",
       "observacao": "Última etapa da temporada, sem lastro."
     }
   ]

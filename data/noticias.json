@@ -1,5 +1,106 @@
 [
   {
+    "id": "2026-12-02-elite-abu-dhabi-expectativa",
+    "tipo": "expectativa",
+    "campeonato": "elite",
+    "data": "2026-12-02",
+    "autor": "Redação DPS",
+    "titulo": "Requena chega a Abu Dhabi com 29 pontos de vantagem, mais do que vale uma vitória",
+    "linha_fina": "Na terça-feira, 8 de dezembro, às 21h, o Elite fecha a temporada sem lastro, com clima pré-definido.",
+    "corpo": [
+      "O Mundial DPS Elite 2026 faz sua última etapa, o GP de Abu Dhabi, na terça-feira, 8 de dezembro, às 21h. É a corrida de número 24, com clima pré-definido (CPD) e sem lastro: todos os carros terão o mesmo desempenho.",
+      "Daniel Requena lidera com 397 pontos, 29 à frente de Gustavo Ferreira (368). Uma vitória vale 25, então a vantagem do líder é maior do que a de uma corrida inteira. Matheus Gregório (315), Thulio Mendes (299) e Jefferson Marchi (298) completam os cinco primeiros, e os dois últimos estão separados por um ponto.",
+      "Entre os construtores, a DPS - Drama, Punição e Sofrimento tem 1189 pontos, 100 a mais que a Myeggsleft Racing Team (1089). Papayas Verdes (918) e Simas Turbo (904) estão separadas por 14 pontos na disputa pelo terceiro lugar.",
+      "Menezes, Diogo Marin, Henrique Valente, Meirelles, Rafa Almeida, Rafa Marques, Chrys e Gerson Bolha não correram no Catar e, pelo item 12.22, largam sem fazer a classificação em Abu Dhabi. As punições só são descontadas na classificação final."
+    ],
+    "resultado": []
+  },
+  {
+    "id": "2026-12-01-elite-catar",
+    "tipo": "corrida",
+    "campeonato": "elite",
+    "data": "2026-12-01",
+    "autor": "Redação DPS",
+    "titulo": "Jefferson Marchi vence o GP do Catar da pole; Requena abre 29 pontos a uma etapa do fim",
+    "linha_fina": "Robinho foi o segundo, Bruno Fernandes saiu de 10º para o pódio e foi o piloto do dia, e Thulio Mendes fez a volta mais rápida.",
+    "destaque": {
+      "piloto": "Bruno Fernandes",
+      "motivo": "Largou em 10º, subiu sete posições até o pódio (3º) e foi eleito o piloto do dia."
+    },
+    "corpo": [
+      "Jefferson Marchi venceu a etapa 23 do Mundial DPS Elite 2026, o GP do Catar, na noite desta terça-feira, 1º de dezembro. Com a Myeggsleft, ele fez a pole (1:23.246), largou na frente e levou as 57 voltas até a bandeirada, cerca de cinco segundos à frente de Robinho, segundo a telemetria. Bruno Fernandes completou o pódio.",
+      "Robinho, da Papayas Verdes, saiu em terceiro e terminou em segundo. O pódio teve a história da noite: Bruno Fernandes, da Simas Turbo, largou em 10º, ganhou sete posições e foi eleito o piloto do dia, mesmo com nove segundos de punições do jogo na conta. Com o resultado, subiu de 13º para 9º no campeonato.",
+      "Daniel Requena foi o quarto, na mesma posição em que largou, e Leo Oliveira subiu de nono para quinto. Arthur Tuta foi o sexto, Gustavo Ferreira, que saiu de quinto, caiu para sétimo, e Welk completou os pontos em nono. Welk cumpriu 52 das 57 voltas, mais de 90% da prova, e foi classificado pelo item 11.2 do regulamento.",
+      "Thulio Mendes fez a volta mais rápida da corrida (1:25.186). Largou em 11º, parou três vezes nos boxes e terminou em oitavo, três posições acima.",
+      "Três pilotos abandonaram e não pontuaram: Matheus Gregório, depois de 23 voltas, Gustavo Isoppo, com 22, e Ricardo Garcia, com 15. Ricardo tinha feito a segunda melhor volta da classificação (1:23.842) e largava em segundo, mas a prova dele terminou bem antes da metade.",
+      "Com 397 pontos, Daniel Requena chega a Abu Dhabi com 29 de vantagem sobre Gustavo Ferreira (368), mais do que os 25 de uma vitória. Matheus Gregório segue em terceiro, com 315, Thulio Mendes é o quarto, com 299, e Jefferson Marchi, com 298, está a um ponto dele. Entre os construtores, a DPS - Drama, Punição e Sofrimento tem 1189 pontos, 100 à frente da Myeggsleft Racing Team (1089). A Papayas Verdes soma 918, a Simas Turbo 904 e a Fúria do Asfalto 675. As punições só entram no desconto final.",
+      "Menezes, Diogo Marin, Henrique Valente, Meirelles, Rafa Almeida, Rafa Marques, Chrys e Gerson Bolha não correram e, pelo item 12.22, largam sem fazer a classificação em Abu Dhabi.",
+      "A próxima etapa, a última da temporada, é o GP de Abu Dhabi, na terça-feira, 8 de dezembro, às 21h, com clima pré-definido (CPD) e sem lastro."
+    ],
+    "resultado": [
+      {
+        "pos": "1",
+        "piloto": "Jefferson Marchi",
+        "equipe": "Myeggsleft Racing Team"
+      },
+      {
+        "pos": "2",
+        "piloto": "Robinho",
+        "equipe": "Papayas Verdes F1 Team"
+      },
+      {
+        "pos": "3",
+        "piloto": "Bruno Fernandes",
+        "equipe": "Simas Turbo"
+      },
+      {
+        "pos": "4",
+        "piloto": "Daniel Requena",
+        "equipe": "DPS - Drama, Punição e Sofrimento"
+      },
+      {
+        "pos": "5",
+        "piloto": "Leo Oliveira",
+        "equipe": "DPS - Drama, Punição e Sofrimento"
+      },
+      {
+        "pos": "6",
+        "piloto": "Arthur Tuta",
+        "equipe": "Simas Turbo"
+      },
+      {
+        "pos": "7",
+        "piloto": "Gustavo Ferreira",
+        "equipe": "Fúria do Asfalto"
+      },
+      {
+        "pos": "8",
+        "piloto": "Thulio Mendes",
+        "equipe": "Myeggsleft Racing Team"
+      },
+      {
+        "pos": "9",
+        "piloto": "Welk",
+        "equipe": "DPS - Drama, Punição e Sofrimento"
+      },
+      {
+        "pos": "NC",
+        "piloto": "Matheus Gregório",
+        "equipe": "Papayas Verdes F1 Team"
+      },
+      {
+        "pos": "NC",
+        "piloto": "Gustavo Isoppo",
+        "equipe": "DPS - Drama, Punição e Sofrimento"
+      },
+      {
+        "pos": "NC",
+        "piloto": "Ricardo Garcia",
+        "equipe": "Fúria do Asfalto"
+      }
+    ]
+  },
+  {
     "id": "2026-11-30-perfil-gustavo-ferreira",
     "tipo": "jornal",
     "campeonato": null,
