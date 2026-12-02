@@ -1,5 +1,46 @@
 [
   {
+    "id": "2026-12-02-perfil-fabinho-luz",
+    "tipo": "jornal",
+    "campeonato": null,
+    "data": "2026-12-02",
+    "autor": "Redação DPS",
+    "capa": false,
+    "titulo": "Fabinho Luz, o vice-líder que reescreveu a própria ficha em 2026",
+    "linha_fina": "Segundo no Mundial DPS, a 30 pontos de Tuta, o piloto da AW Racing Team fez em 2026 todas as vitórias e poles da carreira e baixou a média de chegada de 9,1 para 6,8.",
+    "corpo": [
+      "Fabinho Luz está em segundo no Mundial DPS 2026, com 361 pontos, 30 atrás de Arthur Tuta (391). Pela AW Racing Team, o piloto do Grupo A fez em uma temporada o que não tinha feito nas 40 corridas anteriores: ganhou, largou na frente e virou presença quase fixa no pódio.",
+      "Os números mostram a diferença. Em 2026, são 22 corridas, 2 vitórias, 3 poles e 7 pódios, com posição média de chegada 6,8 e 16 pontos por corrida. Na carreira na DPS League (T18 atual), são 62 corridas, 814 pontos, 2 vitórias, 3 poles, 10 pódios, média de chegada 9,1 e 13 pontos por corrida.",
+      "Isso quer dizer que as duas vitórias e as três poles da carreira vieram todas em 2026, e 7 dos 10 pódios também. Pelas contas, antes da temporada eram 453 pontos em 40 corridas, cerca de 11 por prova, contra mais de 16 neste ano. Para quem tinha zero vitórias antes, dois primeiros lugares parecem pouco só até a gente olhar a coluna ao lado.",
+      "As posições ganhas contam a mesma história. São 53 em 2026, mais do que as 49 de toda a carreira, o que significa que antes do ano atual o saldo era de 4 posições perdidas. Nas sprints, 6 disputadas no ano, ele tem 2 vitórias e 2 poles de shootout, e os dois números também são os totais da carreira.",
+      "A reta final da temporada foi bem aproveitada. A diferença para Tuta, que era de 53 pontos antes do Texas, caiu para 30. No Texas, Fabinho largou na pole com a Aston Martin, o carro de menor desempenho do lastro, e foi terceiro. No México foi quarto. No Brasil, largou em segundo e caiu para nono, o único tropeço do período. E em Miami, a última etapa, foi segundo na sprint, saindo de quarto, e quarto na corrida principal, saindo de 17º.",
+      "Nem tudo é perfeito. Em 2026 são 2 abandonos e 2 desclassificações, e a carreira tem zero voltas mais rápidas em corridas. A ficha de conduta, por outro lado, está limpa: nenhum ponto de punição, nenhuma advertência e nenhuma penalidade.",
+      "Restam duas etapas: o Catar, no domingo, 6 de dezembro, às 21h30, marcada no calendário como etapa surpresa, e Abu Dhabi, no dia 13, a última, sem lastro. Pela tabela oficial, com 25 pontos por vitória, se vencer as duas, Fabinho chega a 411, e Tuta precisa somar 19 pontos ou menos nas duas para ser ultrapassado. Nenhum dos dois tem pontos de punição, então a conta não tem asterisco.",
+      "Atrás dele, Gabriel Arruda tem 311 pontos, 50 a menos, então o vice-campeonato está bem encaminhado. Para quem era coadjuvante na tabela antes de 2026, Fabinho chega ao fim da temporada com o melhor ano da carreira e com a chance de, no mínimo, assustar o líder.",
+      "Dados: tabelas e resultados do Portal DPS e histórico geral da DPS League, atualizados em 2 de dezembro de 2026."
+    ],
+    "imagens": [
+      {
+        "tipo": "card",
+        "src": "img/m/2026-12-02-perfil-fabinho-luz-card.jpg",
+        "alt": "Card de Fabinho Luz na DPS League 2026",
+        "legenda": "Card de piloto da DPS · Fabinho Luz",
+        "w": 600,
+        "h": 900
+      },
+      {
+        "tipo": "grafico",
+        "src": "img/m/2026-12-02-perfil-fabinho-luz-grafico.jpg",
+        "alt": "Gráfico de barras: Fabinho Luz tem 2 vitórias, 7 pódios e média de chegada de 6,8 em 2026, contra 2 vitórias, 10 pódios e média de 9,1 na carreira; todas as vitórias e poles da carreira vieram em 2026.",
+        "legenda": "Fabinho Luz, 2026 x carreira na DPS League. Fonte: FGC.",
+        "w": 1200,
+        "h": 675,
+        "depois": 4
+      }
+    ],
+    "resultado": []
+  },
+  {
     "id": "2026-12-02-elite-abu-dhabi-expectativa",
     "tipo": "expectativa",
     "campeonato": "elite",
