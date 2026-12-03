@@ -256,15 +256,16 @@
   {
    "n": 4,
    "pista": "Arábia Saudita",
-   "data": "2026-12-02",
+   "data": "2026-12-09",
    "hora": "21:00",
    "tipos": [],
-   "status": "proxima"
+   "status": "proxima",
+   "observacao": "Adiada de 02/12 por problema no lobby ao fim da classificação."
   },
   {
    "n": 5,
    "pista": "Austrália",
-   "data": "2026-12-09",
+   "data": "2026-12-16",
    "hora": "21:00",
    "tipos": [],
    "status": "futura"
@@ -272,7 +273,7 @@
   {
    "n": 6,
    "pista": "Miami",
-   "data": "2026-12-16",
+   "data": "2026-12-23",
    "hora": "21:00",
    "tipos": [],
    "status": "futura"
