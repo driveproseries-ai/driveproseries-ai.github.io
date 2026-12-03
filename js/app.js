@@ -501,7 +501,7 @@
     regulamentomc: function () {
       var main = $("#app");
       main.innerHTML = '<div class="wrap"><h1>Regulamento do Modo Carreira</h1><p class="meta">Regras do Modo Carreira da Drive Pro Series: equipes e grupos, orçamento, pontuação, incidentes e punições.</p>' +
-        '<p><a class="botao" href="regulamento/Regulamento_Modo_Carreira.pdf" download>Baixar PDF</a> <a class="botao claro" href="regulamento/leitura-mc.html">Abrir em tela cheia</a></p>' +
+        '<p><a class="botao" href="regulamento/Regulamento_Modo_Carreira.pdf" download>Baixar PDF</a> <a class="botao claro" href="regulamento/leitura-mc.html">Abrir em tela cheia</a> <a class="botao claro" href="regulamento.html">Regulamento do Mundial 2027</a></p>' +
         '<iframe title="Regulamento do Modo Carreira" src="regulamento/leitura-mc.html" style="width:100%;height:80vh;min-height:480px;border:1px solid var(--linha,#ccc);border-radius:6px;background:#0a0a0c" loading="lazy"></iframe></div>';
     },
 
