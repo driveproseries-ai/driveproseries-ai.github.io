@@ -1,7 +1,7 @@
 {
  "id": "mc1t20",
  "nome": "Modo Carreira 1 (T20)",
- "atualizado_em": "2026-11-25",
+ "atualizado_em": "2026-12-02",
  "encerrado": false,
  "fonte_dados": "Formula Game Companion (pontos). Grupos pelo regulamento do Modo Carreira (item 3.3).",
  "pilotos": [
@@ -49,8 +49,8 @@
   },
   {
    "nome": "Ghost",
-   "grupo": "4",
-   "equipe": "Aston Martin",
+   "grupo": "1",
+   "equipe": "Ferrari",
    "pts": 44,
    "pun": 0
   },
@@ -140,8 +140,8 @@
   },
   {
    "nome": "Menezes",
-   "grupo": "1",
-   "equipe": "Ferrari",
+   "grupo": "4",
+   "equipe": "Aston Martin",
    "pts": 0,
    "pun": 0
   },
