@@ -130,5 +130,22 @@
     "categoria": "media",
     "carteira_pts": 6,
     "alerta": "Alerta ao Phep: em curvas em sequência, com um carro ao lado por dentro, é preciso deixar um carro de largura até o fim da curva. Se reincidir, a segunda punição vira grave (12.19). Alerta ao Luca: ao voltar à pista depois de sair dela, retorne com segurança, sem cruzar a trajetória de quem vem ao lado."
+  },
+  {
+    "id": "2026-11-29-mundial-miami-thiago-cesar",
+    "campeonato": "mundial",
+    "etapa": 22,
+    "pista": "Miami",
+    "volta": "11",
+    "data": "2026-11-29",
+    "titulo": "Thiago Diniz × Cesar Jones",
+    "resumo": "Com o setor sob bandeira amarela, Cesar Jones, retardatário com a asa traseira danificada, reduziu e tentou sair da frente do líder Thiago Diniz. Os dois escolheram o mesmo lado da pista ao mesmo tempo, e Cesar saiu para o outro lado em seguida. Não houve contato.",
+    "analise": "Análise por IA com o vídeo de Cesar Jones (o vídeo da acusação não pôde ser acessado), decidida pela Direção. O onboard de Cesar mostra o aviso de amarela, a velocidade caindo para cerca de 12–18 km/h junto ao muro e a retomada logo depois, sem contato e sem outro carro por perto. A Direção entendeu que Cesar tentou evitar o líder e que Thiago Diniz teve a mesma ideia e puxou para o mesmo lado, sem que nenhum dos dois possa ser responsabilizado com clareza.",
+    "regra": "Diretrizes de condução da FIA (v4.1) e item 12.13 do regulamento: toque de corrida, quando nenhum lado pode ser responsabilizado com clareza. Setor sob bandeira amarela, com redução de velocidade para todos. Defesa recebida no prazo, então o item 12.8 não se aplica.",
+    "decisao": "Incidente de corrida",
+    "punicao": "",
+    "categoria": "",
+    "carteira_pts": 0,
+    "alerta": ""
   }
 ]
