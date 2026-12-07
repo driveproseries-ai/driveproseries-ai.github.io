@@ -1,5 +1,139 @@
 [
   {
+    "id": "2026-12-06-mundial-catar",
+    "tipo": "corrida",
+    "campeonato": "mundial",
+    "data": "2026-12-06",
+    "autor": "Redação DPS",
+    "titulo": "Thiago Diniz vence o GP do Catar; Cesar Jones sobe 10 posições e é o piloto do dia",
+    "linha_fina": "Marcos Paulo foi o segundo e Pereira completou o pódio, Cleisson fez a volta mais rápida, e Arthur Tuta chega a 402 pontos, 25 à frente de Fabinho Luz, a uma etapa do fim.",
+    "corpo": [
+      "Thiago Diniz venceu a etapa 23 do Mundial DPS 2026, o GP do Catar, na noite deste domingo, 6 de dezembro. Ele largou em terceiro e controlou a prova. Marcos Paulo, que saiu em segundo, foi o segundo colocado, e Pereira, de sexto no grid, subiu ao pódio na terceira posição. Lucas Bueno, Fabinho Luz e Fabio RGP completaram os seis primeiros.",
+      "Cesar Jones foi o piloto do dia. Largou em 18º e terminou em oitavo, dez posições ganhas, o maior avanço da noite. Jo Caiana, de 17º para nono, e Arthur Tuta, de 16º para décimo, vieram logo atrás. Cleisson, 12º, fez a volta mais rápida da prova (1:26.391).",
+      "A pole ficou com Renato TVR, com 1:25.925, mas a corrida foi outra história: o piloto largou na frente e cruzou a linha em 15º, uma queda de 14 posições. Gustavo Moura foi o único a não ver a bandeirada.",
+      "Marck Bauer não correu, e a Old is Cool teve Feliplay como reserva. Ele terminou em 13º e, como reserva, pontua metade para a equipe, sem somar nada no campeonato de pilotos.",
+      "Arthur Tuta chega a 402 pontos e lidera com 25 de vantagem sobre Fabinho Luz (377). Gabriel Arruda (321), Marcelo (315) e Marck Bauer (309) vêm em seguida. As punições já foram aplicadas: com os descontos, Marck Bauer fica em terceiro, com 309, à frente de Gabriel Arruda (300) e Marcelo (299). Entre os construtores, a Old is Cool soma 1125 pontos, à frente da Katchau Racing Team (1056) e da Papaya & Green Racing (1045).",
+      "Falta uma etapa: Abu Dhabi, no domingo, 13 de dezembro, às 21h30, com clima pré-definido, todos os carros com o mesmo desempenho e sem lastro."
+    ],
+    "resultado": [
+      {
+        "pos": "1",
+        "piloto": "Thiago Diniz",
+        "equipe": "Papaya & Green Racing"
+      },
+      {
+        "pos": "2",
+        "piloto": "Marcos Paulo",
+        "equipe": "Papaya & Green Racing"
+      },
+      {
+        "pos": "3",
+        "piloto": "Pereira",
+        "equipe": "Old is Cool"
+      },
+      {
+        "pos": "4",
+        "piloto": "Lucas Bueno",
+        "equipe": "Katchau Racing Team"
+      },
+      {
+        "pos": "5",
+        "piloto": "Fabinho Luz",
+        "equipe": "AW Racing Team"
+      },
+      {
+        "pos": "6",
+        "piloto": "Fabio RGP",
+        "equipe": "AW Racing Team"
+      },
+      {
+        "pos": "7",
+        "piloto": "Leo Fernandes",
+        "equipe": "Katchau Racing Team"
+      },
+      {
+        "pos": "8",
+        "piloto": "Cesar Jones",
+        "equipe": "Retired Team F1"
+      },
+      {
+        "pos": "9",
+        "piloto": "Jo Caiana",
+        "equipe": "Papaya & Green Racing"
+      },
+      {
+        "pos": "10",
+        "piloto": "Arthur Tuta",
+        "equipe": "Katchau Racing Team"
+      },
+      {
+        "pos": "11",
+        "piloto": "Gabriel Arruda",
+        "equipe": "Old is Cool"
+      },
+      {
+        "pos": "12",
+        "piloto": "Cleisson",
+        "equipe": "Old is Cool"
+      },
+      {
+        "pos": "13",
+        "piloto": "Feliplay",
+        "equipe": "Old is Cool"
+      },
+      {
+        "pos": "14",
+        "piloto": "Gustavo Gallo",
+        "equipe": "Papaya & Green Racing"
+      },
+      {
+        "pos": "15",
+        "piloto": "Renato TVR",
+        "equipe": "AW Racing Team"
+      },
+      {
+        "pos": "16",
+        "piloto": "Marcelo",
+        "equipe": "Retired Team F1"
+      },
+      {
+        "pos": "17",
+        "piloto": "André Paixão",
+        "equipe": "Retired Team F1"
+      },
+      {
+        "pos": "18",
+        "piloto": "Brito",
+        "equipe": "Retired Team F1"
+      },
+      {
+        "pos": "NC",
+        "piloto": "Gustavo Moura",
+        "equipe": "Katchau Racing Team"
+      }
+    ],
+    "destaque": {
+      "piloto": "Cesar Jones",
+      "motivo": "Largou em 18º, terminou em oitavo e foi eleito o piloto do dia por ter ganhado 10 posições."
+    }
+  },
+  {
+    "id": "2026-12-06-mundial-abu-dhabi-expectativa",
+    "tipo": "expectativa",
+    "campeonato": "mundial",
+    "data": "2026-12-06",
+    "autor": "Redação DPS",
+    "titulo": "Tuta chega a Abu Dhabi com 25 pontos de vantagem na decisão do Mundial",
+    "linha_fina": "No domingo, 13 de dezembro, às 21h30, o Mundial DPS 2026 fecha a temporada sem lastro e com clima pré-definido.",
+    "corpo": [
+      "O Mundial DPS 2026 tem sua última etapa, o GP de Abu Dhabi, no domingo, 13 de dezembro, às 21h30. É a corrida de número 24, com clima pré-definido (CPD) e desempenho igual: todos os carros terão a mesma velocidade e não há lastro.",
+      "Arthur Tuta lidera com 402 pontos, 25 à frente de Fabinho Luz (377). Uma vitória vale 25, então o vice-líder só empata se vencer e o líder não pontuar. Na briga pelo terceiro lugar, com as punições já aplicadas, Marck Bauer tem 309, seguido por Gabriel Arruda (300) e Marcelo (299).",
+      "Entre os construtores, a Old is Cool tem 1125 pontos, 69 a mais que a Katchau Racing Team (1056). A Papaya & Green Racing é a terceira, com 1045.",
+      "Pelo item 12.22 do regulamento, quem não correu no Catar e não tem reserva largará sem fazer a classificação. Os pilotos que ainda precisam de definição serão avisados pela Direção."
+    ],
+    "resultado": []
+  },
+  {
     "id": "2026-12-02-perfil-fabinho-luz",
     "tipo": "jornal",
     "campeonato": null,
