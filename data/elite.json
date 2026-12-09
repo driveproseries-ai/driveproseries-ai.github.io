@@ -1,28 +1,28 @@
 {
   "id": "elite",
   "nome": "Mundial DPS Elite 2026",
-  "atualizado_em": "2026-12-02",
+  "atualizado_em": "2026-12-08",
   "fonte_dados": "Formula Game Companion (pontos) e controle de punições da liga",
   "pilotos": [
     {
       "nome": "Daniel Requena",
       "grupo": "A",
       "equipe": "DPS - Drama, Punição e Sofrimento",
-      "pts": 397,
+      "pts": 422,
       "pun": 0
     },
     {
       "nome": "Matheus Gregório",
       "grupo": "A",
       "equipe": "Papayas Verdes F1 Team",
-      "pts": 315,
+      "pts": 331,
       "pun": -6
     },
     {
       "nome": "Thulio Mendes",
       "grupo": "B",
       "equipe": "Myeggsleft Racing Team",
-      "pts": 299,
+      "pts": 313,
       "pun": 0
     },
     {
@@ -36,7 +36,7 @@
       "nome": "Leo Oliveira",
       "grupo": "C",
       "equipe": "DPS - Drama, Punição e Sofrimento",
-      "pts": 284,
+      "pts": 304,
       "pun": 0
     },
     {
@@ -50,7 +50,7 @@
       "nome": "Robinho",
       "grupo": "D",
       "equipe": "Papayas Verdes F1 Team",
-      "pts": 282,
+      "pts": 304,
       "pun": -16
     },
     {
@@ -106,7 +106,7 @@
       "nome": "Arthur Tuta",
       "grupo": "B",
       "equipe": "Simas Turbo",
-      "pts": 146,
+      "pts": 161,
       "pun": 0
     },
     {
@@ -120,7 +120,7 @@
       "nome": "Ricardo Garcia",
       "grupo": "B",
       "equipe": "Fúria do Asfalto",
-      "pts": 124,
+      "pts": 137,
       "pun": -6
     },
     {
@@ -141,27 +141,27 @@
   "construtores": [
     {
       "equipe": "DPS - Drama, Punição e Sofrimento",
-      "pts": 1189,
+      "pts": 1234,
       "pun": 0
     },
     {
       "equipe": "Myeggsleft Racing Team",
-      "pts": 1089,
+      "pts": 1112,
       "pun": -14
     },
     {
       "equipe": "Papayas Verdes F1 Team",
-      "pts": 918,
+      "pts": 956,
       "pun": -38
     },
     {
       "equipe": "Simas Turbo",
-      "pts": 904,
+      "pts": 919,
       "pun": -10
     },
     {
       "equipe": "Fúria do Asfalto",
-      "pts": 675,
+      "pts": 688,
       "pun": -43
     }
   ],
@@ -368,8 +368,7 @@
         "cpd",
         "desempenho_igual"
       ],
-      "status": "proxima",
-      "observacao": "Última etapa da temporada, sem lastro."
+      "status": "realizada"
     }
   ],
   "punicoes_aplicadas": true

@@ -1,5 +1,70 @@
 [
   {
+    "id": "2026-12-08-elite-abu-dhabi",
+    "tipo": "corrida",
+    "campeonato": "elite",
+    "data": "2026-12-08",
+    "autor": "Redação DPS",
+    "titulo": "Requena vence em Abu Dhabi sem uma punição e fecha o Elite 2026 como campeão, com 422 pontos",
+    "linha_fina": "O piloto da DPS - Drama, Punição e Sofrimento fez a pole, venceu a etapa final com cerca de 19 segundos sobre Robinho e Fabinho Luz, de reserva, foi o piloto do dia.",
+    "destaque": {
+      "piloto": "Daniel Requena",
+      "motivo": "Pole, vitória e zero segundo de punição na etapa final: campeão do Mundial DPS Elite 2026 com 422 pontos."
+    },
+    "corpo": [
+      "Daniel Requena é o campeão do Mundial DPS Elite 2026. Ele selou o título na noite desta terça-feira, 8 de dezembro, do jeito que uma decisão pede: fez a pole no GP de Abu Dhabi, largou na frente e venceu as 29 voltas da etapa 24, cerca de 19 segundos à frente de Robinho, segundo a telemetria. Para quem corre pela equipe chamada Drama, Punição e Sofrimento, foi uma noite com pouco drama, nenhuma punição e algum sofrimento só para os rivais.",
+      "A vitória foi limpa de ponta a ponta. Requena marcou 1:23.883 na classificação, a melhor volta da sessão, e não recebeu um segundo de punição nem ali nem na corrida. Parou uma vez nos boxes e cruzou a linha em 42min39s535, com a regularidade de quem não tinha nada a provar e provou mesmo assim. Quem analisa incidentes na liga teve a noite de folga.",
+      "Robinho, da Papayas Verdes, largou em segundo e terminou em segundo, a 19s5 do campeão. Leo Oliveira subiu de quarto para terceiro e deu à DPS - Drama, Punição e Sofrimento dois carros no pódio.",
+      "O piloto do dia foi Fabinho Luz. Reserva da Myeggsleft Racing Team, ele largou em sexto, ganhou duas posições, mais do que qualquer outro na prova, e terminou em quarto. Como reserva, os pontos dele valem metade para a equipe.",
+      "Matheus Gregório largou em terceiro, fez duas paradas e terminou em quinto. Arthur Tuta saiu de quinto, chegou em sexto e levou a volta mais rápida da corrida (1:26.147), consolação que o cronômetro faz questão de registrar. Thulio Mendes foi o sétimo e Ricardo Garcia o oitavo, com 3 segundos de punição na conta. Oito pilotos participaram da etapa de encerramento, segundo a telemetria.",
+      "Com 422 pontos e nenhum desconto por punições, Requena encerra a temporada na frente. Matheus Gregório é o vice, com 331 pontos, ou 325 depois dos 6 pontos de punição. Thulio Mendes é o terceiro, com 313, e Leo Oliveira, com 304 e a ficha limpa, fica em quarto, à frente de Jefferson Marchi (298) e de Robinho (304 menos 16 de punições, ou 288).",
+      "Entre os construtores, a DPS - Drama, Punição e Sofrimento termina o ano na liderança, com 1234 pontos. A Myeggsleft Racing Team vem em segundo, com 1112 (1098 com as punições), seguida pela Papayas Verdes F1 Team, com 956 (918), pela Simas Turbo, com 919 (909), e pela Fúria do Asfalto, com 688 (645).",
+      "Com a etapa de Abu Dhabi termina a temporada 2026 do Elite. As punições entram no desconto final, que já aparece na tabela do site, e a classificação definitiva fica fechada com Daniel Requena no topo: pilotagem limpa, resultado em dia e título merecido."
+    ],
+    "resultado": [
+      {
+        "pos": "1",
+        "piloto": "Daniel Requena",
+        "equipe": "DPS - Drama, Punição e Sofrimento"
+      },
+      {
+        "pos": "2",
+        "piloto": "Robinho",
+        "equipe": "Papayas Verdes F1 Team"
+      },
+      {
+        "pos": "3",
+        "piloto": "Leo Oliveira",
+        "equipe": "DPS - Drama, Punição e Sofrimento"
+      },
+      {
+        "pos": "4",
+        "piloto": "Fabinho Luz",
+        "equipe": "Myeggsleft Racing Team"
+      },
+      {
+        "pos": "5",
+        "piloto": "Matheus Gregório",
+        "equipe": "Papayas Verdes F1 Team"
+      },
+      {
+        "pos": "6",
+        "piloto": "Arthur Tuta",
+        "equipe": "Simas Turbo"
+      },
+      {
+        "pos": "7",
+        "piloto": "Thulio Mendes",
+        "equipe": "Myeggsleft Racing Team"
+      },
+      {
+        "pos": "8",
+        "piloto": "Ricardo Garcia",
+        "equipe": "Fúria do Asfalto"
+      }
+    ]
+  },
+  {
     "id": "2026-12-06-mundial-catar",
     "tipo": "corrida",
     "campeonato": "mundial",
