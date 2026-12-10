@@ -1,5 +1,128 @@
 [
   {
+    "id": "2026-12-09-mc1t20-australia-expectativa",
+    "tipo": "expectativa",
+    "campeonato": "mc1t20",
+    "data": "2026-12-09",
+    "autor": "Redação DPS",
+    "titulo": "Camilo chega a Melbourne na ponta, com a Mercedes de olho nos construtores",
+    "linha_fina": "A quinta etapa do Modo Carreira 1 (T20) acontece na quarta-feira, 16 de dezembro, às 21h, e é a última com janela de transferências aberta.",
+    "corpo": [
+      "O Modo Carreira 1 (T20) segue para a Austrália na quarta-feira, 16 de dezembro, às 21h, com um grid embaralhado pela corrida de Jeddah. Camilo lidera com 73 pontos, Matheus Gregório tem 70 e Jefferson Marchi, 68. Rafa Hulk e Pilpro vêm empatados com 61, e Luca, com 57, entrou de vez na briga depois da vitória. Uma vitória vale 25 pontos, então quase todo mundo ainda pode sonhar com o topo.",
+      "Entre os construtores, a Mercedes retomou a liderança com 139 pontos, 10 à frente da Williams (129), e a Alpine aparece em terceiro com 120. Ferrari (98) e Cadillac (92) fecham a zona das equipes que ainda sonham alto.",
+      "Lembrete de calendário: depois de Melbourne vêm Miami (23 de dezembro), Abu Dhabi (13 de janeiro) e a decisão na Bélgica (20 de janeiro). A janela de transferências vai até o fim desta quinta etapa, então é a última chance de trocar de macacão sem pagar multa.",
+      "E um recado aos ausentes de Jeddah: Santiago, Will Tefé, Ricardo Garcia, Daan e Dr Rafael não correram nem mandaram reserva, e por isso devem largar na Austrália sem fazer a classificação. Quem quiser evitar a largada lá do fundo ainda tem tempo de acertar a agenda."
+    ],
+    "resultado": []
+  },
+  {
+    "id": "2026-12-09-mc1t20-arabia-saudita",
+    "tipo": "corrida",
+    "campeonato": "mc1t20",
+    "data": "2026-12-09",
+    "autor": "Redação DPS",
+    "titulo": "Luca faz a pole, vence em Jeddah e leva a Mercedes de volta à liderança dos construtores",
+    "linha_fina": "Camilo foi segundo, Gregório completou o pódio com a Mercedes, e Matheus Leão, que largou em oitavo e terminou em quinto, foi eleito o piloto do dia.",
+    "destaque": {
+      "piloto": "Matheus Leão",
+      "motivo": "Largou em oitavo, terminou em quinto e foi eleito o piloto do dia."
+    },
+    "corpo": [
+      "Adiada uma semana por causa do lobby, a corrida de Jeddah finalmente aconteceu, e Luca fez questão de que a espera valesse a pena. Cravou a pole (1min28s987), largou na frente e cruzou a linha em primeiro depois de 42min59s524, ainda levando a volta mais rápida da prova (1min30s868). É a primeira vitória dele no Modo Carreira 1 (T20), e a Mercedes ainda levou o terceiro lugar com Matheus Gregório.",
+      "Camilo, da Ferrari, largou em quarto e terminou em segundo, a 2,6 segundos do vencedor, o suficiente para assumir a liderança do campeonato com 73 pontos. Gregório vem logo atrás, com 70, e Jefferson Marchi, que largou em quinto e terminou em 11º, com 68. Rafa Hulk e Pilpro dividem os 61 pontos na quarta e quinta posições. Nas equipes, a Mercedes salta para o topo com 139 pontos, à frente de Williams (129) e Alpine (120).",
+      "Matheus Leão, da Cadillac, largou em oitavo e foi comendo carros pela estrada até receber a bandeirada em quinto, o que lhe rendeu o título de piloto do dia. Fabinho Luz, o outro Cadillac, partiu de 14º e terminou em sétimo, e a equipe saiu de Jeddah com 92 pontos. Daniel Requena, da Racing Bulls, foi o grande escalador do dia: largou em 10º, levou três segundos de punição do jogo e terminou em quarto, mesmo assim. Soares fez da sexta posição um ótimo negócio para a Haas.",
+      "Foi uma noite de macacão emprestado. Axel correu pela Alpine no lugar de Lucas Lolu e terminou em oitavo, somando só para os construtores. Pela Williams, Lucas substituiu Rafa Hulk, e Lucas Bueno assumiu o carro de Menezes na Aston Martin; nenhum dos dois reservas pontuou. No fim, a corrida foi cruel com quem estava na frente: Ghost, que largava em segundo, foi vítima de um bug do jogo na sexta volta e ficou pelo caminho. A organização tratou o caso como exceção: no FGC ele consta como NC, mas na tabela do site ele leva os pontos do 16º lugar (7), e é por isso que está com 51 pontos. Os demais abandonos permanecem sem pontuar.",
+      "A próxima parada é a Austrália, na quarta-feira, 16 de dezembro, às 21h. Com cinco pilotos separados por 12 pontos no topo, ninguém tem muito motivo para respirar fundo."
+    ],
+    "resultado": [
+      {
+        "pos": "1",
+        "piloto": "Luca",
+        "equipe": "Mercedes"
+      },
+      {
+        "pos": "2",
+        "piloto": "Camilo",
+        "equipe": "Ferrari"
+      },
+      {
+        "pos": "3",
+        "piloto": "Matheus Gregório",
+        "equipe": "Mercedes"
+      },
+      {
+        "pos": "4",
+        "piloto": "Daniel Requena",
+        "equipe": "Racing Bulls"
+      },
+      {
+        "pos": "5",
+        "piloto": "Matheus Leão",
+        "equipe": "Cadillac"
+      },
+      {
+        "pos": "6",
+        "piloto": "Soares",
+        "equipe": "Haas"
+      },
+      {
+        "pos": "7",
+        "piloto": "Fabinho Luz",
+        "equipe": "Cadillac"
+      },
+      {
+        "pos": "8",
+        "piloto": "Axel (reserva)",
+        "equipe": "Alpine"
+      },
+      {
+        "pos": "9",
+        "piloto": "Zanon",
+        "equipe": "Red Bull Racing"
+      },
+      {
+        "pos": "10",
+        "piloto": "Pilpro",
+        "equipe": "Alpine"
+      },
+      {
+        "pos": "11",
+        "piloto": "Jefferson Marchi",
+        "equipe": "Williams"
+      },
+      {
+        "pos": "NC",
+        "piloto": "Lucas Bueno (reserva)",
+        "equipe": "Aston Martin"
+      },
+      {
+        "pos": "NC",
+        "piloto": "Lucas (reserva)",
+        "equipe": "Williams"
+      },
+      {
+        "pos": "NC",
+        "piloto": "Gomes",
+        "equipe": "Aston Martin"
+      },
+      {
+        "pos": "NC",
+        "piloto": "Marcelo Darksid",
+        "equipe": "Haas"
+      },
+      {
+        "pos": "NC",
+        "piloto": "Ghost",
+        "equipe": "Ferrari"
+      },
+      {
+        "pos": "NC",
+        "piloto": "Phep",
+        "equipe": "Red Bull Racing"
+      }
+    ]
+  },
+  {
     "id": "2026-12-08-elite-abu-dhabi",
     "tipo": "corrida",
     "campeonato": "elite",
