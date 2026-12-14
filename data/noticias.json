@@ -104,6 +104,47 @@
     ]
   },
   {
+    "id": "2026-12-12-perfil-daniel-requena",
+    "tipo": "jornal",
+    "campeonato": null,
+    "data": "2026-12-12",
+    "autor": "Redação DPS",
+    "capa": false,
+    "titulo": "Daniel Requena, o campeão do \"Drama, Punição e Sofrimento\" que fechou o ano sem punição",
+    "linha_fina": "Campeão do Mundial DPS Elite 2026 com 422 pontos, o piloto da DPS venceu 4 etapas, fez 3 poles, subiu ao pódio 12 vezes e terminou a temporada sem um ponto de punição.",
+    "corpo": [
+      "Daniel Requena é o campeão do Mundial DPS Elite 2026. Fechou a temporada com 422 pontos depois de vencer a última etapa, em Abu Dhabi, com pole e cerca de 19 segundos de vantagem sobre Robinho. O vice-campeão, Matheus Gregório, terminou com 331.",
+      "Há uma ironia no troféu: o campeão defende a DPS - Drama, Punição e Sofrimento e passou o ano inteiro sem punição. São zero pontos de punição, zero advertências e zero penalidades em 24 corridas, e também em toda a carreira na liga. O drama, pelo jeito, ficou só no nome da equipe, que também terminou na frente dos construtores, com 1.234 pontos.",
+      "Os números de 2026 mostram a regularidade: 24 corridas, 4 vitórias, 3 poles, 12 pódios, 7 voltas mais rápidas e 2 troféus de piloto do dia, com posição média de chegada 5,3 e 18 pontos por corrida. Na carreira na DPS League (T18 atual), são 41 corridas, 697 pontos, 7 vitórias, 3 poles, 20 pódios, 9 voltas mais rápidas, média de chegada 5,6 e 17 pontos por corrida.",
+      "Pelas contas, antes de 2026 eram 17 corridas, 3 vitórias, 8 pódios e 2 voltas mais rápidas. Neste ano, ele fez mais voltas mais rápidas do que em todo o resto da carreira somado, e as 3 poles do histórico são todas de 2026.",
+      "O perfil é de quem lidera, e não de quem recupera. Foram 37 posições ganhas em relação ao grid em 2026, o que faz sentido para quem larga e chega perto da frente, como mostra a média de 5,3.",
+      "A liderança foi construída com regularidade. Em 23 de outubro, ele tinha 310 pontos e 43 de vantagem sobre Gustavo Ferreira. A diferença caiu para 29 no México e subiu para 31 no Brasil, onde saiu de terceiro com a Aston Martin, o pior carro do lastro, e terminou em segundo. Foi a 26 depois de Las Vegas, onde fechou o pódio e fez a volta mais rápida, e voltou a 29 no Catar, onde foi quarto. Em Abu Dhabi, sem lastro, resolveu o assunto com pole e vitória.",
+      "Nem tudo foi perfeito: são 3 abandonos no ano e 7 na carreira. Mas, com a ficha de punições em branco, o saldo é de um campeão que não deu trabalho para a direção de prova, o que, na equipe dele, quase pede uma menção honrosa.",
+      "O campeão de 2025 foi Matheus Gregório, que agora termina como vice. Requena fecha 2026 com o título de pilotos, o de construtores da DPS e uma ficha sem punições.",
+      "Dados: tabelas e resultados do Portal DPS e histórico geral da DPS League, atualizados em 12 de dezembro de 2026."
+    ],
+    "imagens": [
+      {
+        "tipo": "card",
+        "src": "img/m/2026-12-12-perfil-daniel-requena-card.jpg",
+        "alt": "Card de Daniel Requena na DPS League 2026",
+        "legenda": "Card de piloto da DPS · Daniel Requena",
+        "w": 600,
+        "h": 900
+      },
+      {
+        "tipo": "grafico",
+        "src": "img/m/2026-12-12-perfil-daniel-requena-grafico.jpg",
+        "alt": "Gráfico de barras: Daniel Requena tem 4 vitórias, 12 pódios e 7 voltas mais rápidas em 2026, contra 7 vitórias, 20 pódios e 9 voltas mais rápidas na carreira; as 3 poles da carreira vieram todas em 2026.",
+        "legenda": "Daniel Requena, 2026 x carreira na DPS League. Fonte: FGC.",
+        "w": 1200,
+        "h": 675,
+        "depois": 4
+      }
+    ],
+    "resultado": []
+  },
+  {
     "id": "2026-12-09-mc1t20-australia-expectativa",
     "tipo": "expectativa",
     "campeonato": "mc1t20",
