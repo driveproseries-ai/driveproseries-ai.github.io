@@ -1,5 +1,109 @@
 [
   {
+    "id": "2026-12-13-mundial-abu-dhabi",
+    "tipo": "corrida",
+    "campeonato": "mundial",
+    "data": "2026-12-13",
+    "autor": "Redação DPS",
+    "titulo": "Fabinho Luz vence em Abu Dhabi, mas Arthur Tuta fecha o Mundial DPS 2026 como campeão, com 422 pontos",
+    "linha_fina": "Pole e vitória de Fabinho Luz na etapa final, com Marcos Paulo em segundo e o campeão em terceiro. Cleisson, que subiu seis posições, foi o piloto do dia.",
+    "destaque": {
+      "piloto": "Arthur Tuta",
+      "motivo": "Terceiro em Abu Dhabi e campeão do Mundial DPS 2026 com 422 pontos, 20 à frente de Fabinho Luz."
+    },
+    "corpo": [
+      "Arthur Tuta é o campeão do Mundial DPS 2026. A decisão veio na noite deste domingo, 13 de dezembro, no GP de Abu Dhabi, a etapa 24. Fabinho Luz fez a pole, largou na frente e venceu as 58 voltas em 1h25min57s, segundo a telemetria, mas o título já estava no bolso de quem chegou em terceiro: Arthur terminou com 422 pontos, contra 402 do vencedor.",
+      "Fabinho não deu chance de drama na pista. Largou em primeiro com a pole de 1:23.842, parou duas vezes e cruzou a linha 20 segundos e 4 décimos à frente de Marcos Paulo, que largou e terminou em segundo. Arthur Tuta saiu de quarto e subiu uma posição para completar o pódio, a 22 segundos do vencedor. Um pódio com cara de final de temporada: o campeão, o vice e o homem que passou o ano inteiro fazendo as contas.",
+      "Atrás deles, Marck Bauer subiu de sétimo para quarto e Gabriel Arruda terminou em quinto, com 3 segundos de punição na conta. O melhor da noite no sobe e desce foi Cleisson: largou em 14º, terminou em oitavo, ganhou seis posições e foi eleito piloto do dia. Pereira também veio de longe, do 11º ao sexto lugar, e Leo Fernandes saiu da última posição do grid para o 11º.",
+      "Lucas Bueno, 12º na chegada, levou a volta mais rápida da corrida (1:26.163). Fabio RGP abandonou nas primeiras voltas e foi o único que não viu a bandeira quadriculada. Brito, Gustavo Moura e Cesar Jones terminaram com 98,3% da distância, o que garante pontos. Quatro pilotos não participaram da etapa: Marcelo, Gustavo Gallo, André Paixão e Edy Santos.",
+      "A etapa final foi sem lastro e com classificação curta, o que ajudou os carros de trás a se misturar mais do que o normal. O resultado do ano: Arthur Tuta, da Katchau Racing Team, campeão com 422 pontos; Fabinho Luz, da AW Racing Team, vice com 402; Marck Bauer, da Old is Cool, terceiro com 326. Gabriel Arruda (337 menos 21 de punições, ou 316) fecha em quarto, à frente de Cesar Jones (300) e de Marcelo (299).",
+      "Entre os construtores, a Old is Cool é campeã com 1186 pontos, ou 1150 com as punições. A Katchau Racing Team vem em segundo com 1102 (1048), e a Papaya & Green Racing em terceiro, com 1092 (1046). Com os descontos finais, a AW Racing Team, que fez 852 pontos (825), ultrapassa a Retired Team F1, que somou 868 (811), e fica com o quarto lugar.",
+      "As punições entram no desconto final e já aparecem na tabela do site. Com a bandeira quadriculada em Abu Dhabi, termina a temporada 2026 do Mundial DPS. Parabéns ao campeão, e obrigado a quem manteve a pista limpa até o fim. Ou ao menos mais limpa do que em Singapura."
+    ],
+    "resultado": [
+      {
+        "pos": "1",
+        "piloto": "Fabinho Luz",
+        "equipe": "AW Racing Team"
+      },
+      {
+        "pos": "2",
+        "piloto": "Marcos Paulo",
+        "equipe": "Papaya & Green Racing"
+      },
+      {
+        "pos": "3",
+        "piloto": "Arthur Tuta",
+        "equipe": "Katchau Racing Team"
+      },
+      {
+        "pos": "4",
+        "piloto": "Marck Bauer",
+        "equipe": "Old is Cool"
+      },
+      {
+        "pos": "5",
+        "piloto": "Gabriel Arruda",
+        "equipe": "Old is Cool"
+      },
+      {
+        "pos": "6",
+        "piloto": "Pereira",
+        "equipe": "Old is Cool"
+      },
+      {
+        "pos": "7",
+        "piloto": "Thiago Diniz",
+        "equipe": "Papaya & Green Racing"
+      },
+      {
+        "pos": "8",
+        "piloto": "Cleisson",
+        "equipe": "Old is Cool"
+      },
+      {
+        "pos": "9",
+        "piloto": "Renato TVR",
+        "equipe": "AW Racing Team"
+      },
+      {
+        "pos": "10",
+        "piloto": "Jo Caiana",
+        "equipe": "Papaya & Green Racing"
+      },
+      {
+        "pos": "11",
+        "piloto": "Leo Fernandes",
+        "equipe": "Katchau Racing Team"
+      },
+      {
+        "pos": "12",
+        "piloto": "Lucas Bueno",
+        "equipe": "Katchau Racing Team"
+      },
+      {
+        "pos": "13",
+        "piloto": "Brito",
+        "equipe": "Retired Team F1"
+      },
+      {
+        "pos": "14",
+        "piloto": "Gustavo Moura",
+        "equipe": "Katchau Racing Team"
+      },
+      {
+        "pos": "15",
+        "piloto": "Cesar Jones",
+        "equipe": "Retired Team F1"
+      },
+      {
+        "pos": "16",
+        "piloto": "Fabio RGP",
+        "equipe": "AW Racing Team"
+      }
+    ]
+  },
+  {
     "id": "2026-12-09-mc1t20-australia-expectativa",
     "tipo": "expectativa",
     "campeonato": "mc1t20",

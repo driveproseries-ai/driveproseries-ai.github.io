@@ -1,29 +1,43 @@
 {
   "id": "mundial",
   "nome": "Mundial DPS 2026",
-  "atualizado_em": "2026-12-06",
+  "atualizado_em": "2026-12-13",
   "fonte_dados": "Formula Game Companion (pontos) e controle de punições da liga",
   "pilotos": [
     {
       "nome": "Arthur Tuta",
       "grupo": "A",
       "equipe": "Katchau Racing Team",
-      "pts": 402,
+      "pts": 422,
       "pun": 0
     },
     {
       "nome": "Fabinho Luz",
       "grupo": "A",
       "equipe": "AW Racing Team",
-      "pts": 377,
+      "pts": 402,
+      "pun": 0
+    },
+    {
+      "nome": "Marck Bauer",
+      "grupo": "A",
+      "equipe": "Old is Cool",
+      "pts": 326,
       "pun": 0
     },
     {
       "nome": "Gabriel Arruda",
       "grupo": "C",
       "equipe": "Old is Cool",
-      "pts": 321,
+      "pts": 337,
       "pun": -21
+    },
+    {
+      "nome": "Cesar Jones",
+      "grupo": "C",
+      "equipe": "Retired Team F1",
+      "pts": 305,
+      "pun": -5
     },
     {
       "nome": "Marcelo",
@@ -33,52 +47,52 @@
       "pun": -16
     },
     {
-      "nome": "Marck Bauer",
-      "grupo": "A",
-      "equipe": "Old is Cool",
-      "pts": 309,
-      "pun": 0
-    },
-    {
-      "nome": "Cesar Jones",
-      "grupo": "C",
-      "equipe": "Retired Team F1",
-      "pts": 299,
-      "pun": -5
-    },
-    {
       "nome": "Marcos Paulo",
       "grupo": "B",
       "equipe": "Papaya & Green Racing",
-      "pts": 295,
+      "pts": 317,
       "pun": -36
-    },
-    {
-      "nome": "Leo Fernandes",
-      "grupo": "B",
-      "equipe": "Katchau Racing Team",
-      "pts": 287,
-      "pun": -29
-    },
-    {
-      "nome": "Cleisson",
-      "grupo": "B",
-      "equipe": "Old is Cool",
-      "pts": 268,
-      "pun": -10
-    },
-    {
-      "nome": "Lucas Bueno",
-      "grupo": "C",
-      "equipe": "Katchau Racing Team",
-      "pts": 265,
-      "pun": -10
     },
     {
       "nome": "Thiago Diniz",
       "grupo": "D",
       "equipe": "Papaya & Green Racing",
-      "pts": 258,
+      "pts": 272,
+      "pun": 0
+    },
+    {
+      "nome": "Cleisson",
+      "grupo": "B",
+      "equipe": "Old is Cool",
+      "pts": 281,
+      "pun": -10
+    },
+    {
+      "nome": "Leo Fernandes",
+      "grupo": "B",
+      "equipe": "Katchau Racing Team",
+      "pts": 297,
+      "pun": -29
+    },
+    {
+      "nome": "Lucas Bueno",
+      "grupo": "C",
+      "equipe": "Katchau Racing Team",
+      "pts": 274,
+      "pun": -10
+    },
+    {
+      "nome": "Pereira",
+      "grupo": "D",
+      "equipe": "Old is Cool",
+      "pts": 267,
+      "pun": -5
+    },
+    {
+      "nome": "Jo Caiana",
+      "grupo": "C",
+      "equipe": "Papaya & Green Racing",
+      "pts": 255,
       "pun": 0
     },
     {
@@ -87,20 +101,6 @@
       "equipe": "Papaya & Green Racing",
       "pts": 255,
       "pun": -10
-    },
-    {
-      "nome": "Pereira",
-      "grupo": "D",
-      "equipe": "Old is Cool",
-      "pts": 252,
-      "pun": -5
-    },
-    {
-      "nome": "Jo Caiana",
-      "grupo": "C",
-      "equipe": "Papaya & Green Racing",
-      "pts": 244,
-      "pun": 0
     },
     {
       "nome": "André Paixão",
@@ -113,7 +113,7 @@
       "nome": "Renato TVR",
       "grupo": "B",
       "equipe": "AW Racing Team",
-      "pts": 218,
+      "pts": 230,
       "pun": -12
     },
     {
@@ -127,7 +127,7 @@
       "nome": "Gustavo Moura",
       "grupo": "D",
       "equipe": "Katchau Racing Team",
-      "pts": 125,
+      "pts": 132,
       "pun": -15
     },
     {
@@ -141,35 +141,35 @@
       "nome": "Brito",
       "grupo": "D",
       "equipe": "Retired Team F1",
-      "pts": 66,
+      "pts": 74,
       "pun": -20
     }
   ],
   "construtores": [
     {
       "equipe": "Old is Cool",
-      "pts": 1125,
+      "pts": 1186,
       "pun": -36
     },
     {
       "equipe": "Katchau Racing Team",
-      "pts": 1056,
+      "pts": 1102,
       "pun": -54
     },
     {
       "equipe": "Papaya & Green Racing",
-      "pts": 1045,
+      "pts": 1092,
       "pun": -46
     },
     {
-      "equipe": "Retired Team F1",
-      "pts": 854,
-      "pun": -57
+      "equipe": "AW Racing Team",
+      "pts": 852,
+      "pun": -27
     },
     {
-      "equipe": "AW Racing Team",
-      "pts": 815,
-      "pun": -27
+      "equipe": "Retired Team F1",
+      "pts": 868,
+      "pun": -57
     }
   ],
   "calendario": [
@@ -379,8 +379,7 @@
         "cpd",
         "desempenho_igual"
       ],
-      "status": "proxima",
-      "observacao": "Última etapa da temporada, sem lastro."
+      "status": "realizada"
     }
   ],
   "punicoes_aplicadas": true
