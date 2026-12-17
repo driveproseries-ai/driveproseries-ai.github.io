@@ -1,5 +1,114 @@
 [
   {
+    "id": "2026-12-16-mc1t20-miami-expectativa",
+    "tipo": "expectativa",
+    "campeonato": "mc1t20",
+    "data": "2026-12-16",
+    "autor": "Redação DPS",
+    "titulo": "Camilo chega a Miami com 15 pontos de vantagem sobre Pilpro",
+    "linha_fina": "A sexta etapa do Modo Carreira 1 (T20) acontece na quarta-feira, 23 de dezembro, às 21h, com a Alpine na ponta dos construtores.",
+    "corpo": [
+      "O Modo Carreira 1 (T20) segue para Miami na quarta-feira, 23 de dezembro, às 21h. Camilo lidera com 95 pontos, 15 à frente de Pilpro (80). Matheus Gregório tem 70, Luca soma 69 e Jefferson Marchi, 68, de modo que o terceiro, o quarto e o quinto colocados cabem em apenas dois pontos.",
+      "Entre as equipes, a Alpine dispara com 157 pontos, seguida da Mercedes (151) e da Williams (129). Ferrari (120), Red Bull (119) e Cadillac (119) disputam o quarto lugar numa diferença de um ponto, e quem sair na frente em Miami toma a posição.",
+      "Faltam três corridas para o fim da temporada: Miami (23 de dezembro), Abu Dhabi (13 de janeiro) e a decisão na Bélgica (20 de janeiro). A janela de transferências foi encerrada com a corrida de Melbourne.",
+      "E um lembrete para os ausentes da Austrália: Matheus Gregório, Jefferson Marchi, Rafa Hulk, Ghost, Santiago, Ricardo Garcia, Will Tefé, Daan e Dr Rafael não correram nem mandaram reserva, e por isso devem largar em Miami sem fazer a classificação."
+    ],
+    "resultado": []
+  },
+  {
+    "id": "2026-12-16-mc1t20-australia",
+    "tipo": "corrida",
+    "campeonato": "mc1t20",
+    "data": "2026-12-16",
+    "autor": "Redação DPS",
+    "titulo": "Requena vence na Austrália saindo do 13º lugar, e Camilo abre 15 pontos na liderança",
+    "linha_fina": "Com o grid definido por sorteio, o piloto da Racing Bulls cruzou em primeiro, Camilo foi segundo, Phep fechou o pódio e Requena ainda levou o título de piloto do dia.",
+    "destaque": {
+      "piloto": "Daniel Requena",
+      "motivo": "Largou em 13º, venceu a corrida e foi eleito o piloto do dia."
+    },
+    "corpo": [
+      "A quinta etapa do Modo Carreira 1 (T20) teve grid sorteado, e Daniel Requena aproveitou a bagunça como quem já tinha o roteiro decorado. Largou em 13º, foi abrindo caminho pelo pelotão e recebeu a bandeirada em primeiro lugar, na primeira vitória dele na categoria. A Racing Bulls saiu de Melbourne com 25 pontos novos na conta e o troféu de piloto do dia debaixo do braço.",
+      "Camilo, da Ferrari, largou em 14º, o penúltimo do grid, e fez o caminho mais longo: terminou em segundo e ampliou a liderança do campeonato para 95 pontos. Phep, da Red Bull, partiu de nono e completou o pódio. Pilpro (Alpine) foi o quarto, Lucas Lolu (Alpine) o quinto e Soares (Haas) o sexto, o que rendeu uma noite excelente para a Alpine: 37 pontos num só jogo e a liderança dos construtores, com 157.",
+      "No meio do pelotão, Zanon (Red Bull) terminou em oitavo e Fabinho Luz (Cadillac) em nono. Luca, da Mercedes, saiu de quinto e ficou com o 11º lugar, e Menezes, da Aston Martin, fechou a fila dos classificados em 12º. Marcelo Darksid (Haas) e Gomes (Aston Martin) não viram a bandeirada e ficaram sem pontuar.",
+      "Foi noite de macacão emprestado. Lucas Bueno correu pela Aston Martin e terminou em sétimo, e Tato, que entrou na vaga de Matheus Leão, foi o décimo pela Cadillac. Os pontos dos dois reservas valem só para as equipes: a Aston Martin chega a 100 e a Cadillac, a 119. Quem esperava ver Matheus Gregório, Jefferson Marchi, Rafa Hulk, Ghost, Santiago, Ricardo Garcia, Will Tefé, Daan e Dr Rafael também ficou sem ver: nenhum deles apareceu e nenhum mandou reserva.",
+      "Na tabela, Pilpro é o vice, com 80 pontos, seguido de Matheus Gregório (70), Luca (69) e Jefferson Marchi (68). Requena subiu para 63 e é o sétimo. Entre as equipes, a Mercedes é a segunda, com 151, e a Williams, terceira, com 129. Ferrari (120), Red Bull (119) e Cadillac (119) vêm logo atrás, praticamente emboladas.",
+      "A próxima parada é Miami, na quarta-feira, 23 de dezembro, às 21h. Com a janela de transferências já fechada, quem estava de olho em uma troca de macacão terá de esperar a próxima temporada."
+    ],
+    "resultado": [
+      {
+        "pos": "1",
+        "piloto": "Daniel Requena",
+        "equipe": "Racing Bulls"
+      },
+      {
+        "pos": "2",
+        "piloto": "Camilo",
+        "equipe": "Ferrari"
+      },
+      {
+        "pos": "3",
+        "piloto": "Phep",
+        "equipe": "Red Bull Racing"
+      },
+      {
+        "pos": "4",
+        "piloto": "Pilpro",
+        "equipe": "Alpine"
+      },
+      {
+        "pos": "5",
+        "piloto": "Lucas Lolu",
+        "equipe": "Alpine"
+      },
+      {
+        "pos": "6",
+        "piloto": "Soares",
+        "equipe": "Haas"
+      },
+      {
+        "pos": "7",
+        "piloto": "Lucas Bueno (reserva)",
+        "equipe": "Aston Martin"
+      },
+      {
+        "pos": "8",
+        "piloto": "Zanon",
+        "equipe": "Red Bull Racing"
+      },
+      {
+        "pos": "9",
+        "piloto": "Fabinho Luz",
+        "equipe": "Cadillac"
+      },
+      {
+        "pos": "10",
+        "piloto": "Tato (reserva)",
+        "equipe": "Cadillac"
+      },
+      {
+        "pos": "11",
+        "piloto": "Luca",
+        "equipe": "Mercedes"
+      },
+      {
+        "pos": "12",
+        "piloto": "Menezes",
+        "equipe": "Aston Martin"
+      },
+      {
+        "pos": "NC",
+        "piloto": "Marcelo Darksid",
+        "equipe": "Haas"
+      },
+      {
+        "pos": "NC",
+        "piloto": "Gomes",
+        "equipe": "Aston Martin"
+      }
+    ]
+  },
+  {
     "id": "2026-12-13-mundial-abu-dhabi",
     "tipo": "corrida",
     "campeonato": "mundial",

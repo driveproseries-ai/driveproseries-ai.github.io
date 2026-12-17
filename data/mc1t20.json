@@ -1,298 +1,298 @@
 {
- "id": "mc1t20",
- "nome": "Modo Carreira 1 (T20)",
- "atualizado_em": "2026-12-09",
- "encerrado": false,
- "fonte_dados": "Formula Game Companion (pontos). Grupos pelo regulamento do Modo Carreira (item 3.3).",
- "pilotos": [
-  {
-   "nome": "Camilo",
-   "grupo": "1",
-   "equipe": "Ferrari",
-   "pts": 73,
-   "pun": 0
-  },
-  {
-   "nome": "Matheus Gregório",
-   "grupo": "1",
-   "equipe": "Mercedes",
-   "pts": 70,
-   "pun": 0
-  },
-  {
-   "nome": "Jefferson Marchi",
-   "grupo": "3",
-   "equipe": "Williams",
-   "pts": 68,
-   "pun": 0
-  },
-  {
-   "nome": "Rafa Hulk",
-   "grupo": "3",
-   "equipe": "Williams",
-   "pts": 61,
-   "pun": 0
-  },
-  {
-   "nome": "Pilpro",
-   "grupo": "2",
-   "equipe": "Alpine",
-   "pts": 61,
-   "pun": 0
-  },
-  {
-   "nome": "Luca",
-   "grupo": "1",
-   "equipe": "Mercedes",
-   "pts": 57,
-   "pun": 0
-  },
-  {
-   "nome": "Ghost",
-   "grupo": "1",
-   "equipe": "Ferrari",
-   "pts": 51,
-   "pun": 0
-  },
-  {
-   "nome": "Soares",
-   "grupo": "2",
-   "equipe": "Haas",
-   "pts": 50,
-   "pun": 0
-  },
-  {
-   "nome": "Matheus Leão",
-   "grupo": "4",
-   "equipe": "Cadillac",
-   "pts": 47,
-   "pun": 0
-  },
-  {
-   "nome": "Zanon",
-   "grupo": "1",
-   "equipe": "Red Bull Racing",
-   "pts": 45,
-   "pun": 0
-  },
-  {
-   "nome": "Fabinho Luz",
-   "grupo": "4",
-   "equipe": "Cadillac",
-   "pts": 45,
-   "pun": 0
-  },
-  {
-   "nome": "Lucas Lolu",
-   "grupo": "2",
-   "equipe": "Alpine",
-   "pts": 44,
-   "pun": 0
-  },
-  {
-   "nome": "Phep",
-   "grupo": "1",
-   "equipe": "Red Bull Racing",
-   "pts": 39,
-   "pun": -6
-  },
-  {
-   "nome": "Santiago",
-   "grupo": "1",
-   "equipe": "McLaren",
-   "pts": 39,
-   "pun": 0
-  },
-  {
-   "nome": "Daniel Requena",
-   "grupo": "3",
-   "equipe": "Racing Bulls",
-   "pts": 38,
-   "pun": 0
-  },
-  {
-   "nome": "Gomes",
-   "grupo": "4",
-   "equipe": "Aston Martin",
-   "pts": 29,
-   "pun": 0
-  },
-  {
-   "nome": "Ricardo Garcia",
-   "grupo": "3",
-   "equipe": "Racing Bulls",
-   "pts": 15,
-   "pun": 0
-  },
-  {
-   "nome": "Marcelo Darksid",
-   "grupo": "2",
-   "equipe": "Haas",
-   "pts": 12,
-   "pun": 0
-  },
-  {
-   "nome": "Will Tefé",
-   "grupo": "1",
-   "equipe": "McLaren",
-   "pts": 10,
-   "pun": 0
-  },
-  {
-   "nome": "Menezes",
-   "grupo": "4",
-   "equipe": "Aston Martin",
-   "pts": 0,
-   "pun": 0
-  },
-  {
-   "nome": "Daan",
-   "grupo": "3",
-   "equipe": "Audi",
-   "pts": 0,
-   "pun": 0
-  },
-  {
-   "nome": "Dr Rafael",
-   "grupo": "3",
-   "equipe": "Audi",
-   "pts": 0,
-   "pun": 0
-  }
- ],
- "construtores": [
-  {
-   "equipe": "Mercedes",
-   "pts": 139,
-   "pun": 0,
-   "grupo": "1"
-  },
-  {
-   "equipe": "Williams",
-   "pts": 129,
-   "pun": 0,
-   "grupo": "3"
-  },
-  {
-   "equipe": "Alpine",
-   "pts": 120,
-   "pun": 0,
-   "grupo": "2"
-  },
-  {
-   "equipe": "Ferrari",
-   "pts": 98,
-   "pun": 0,
-   "grupo": "1"
-  },
-  {
-   "equipe": "Cadillac",
-   "pts": 92,
-   "pun": 0,
-   "grupo": "4"
-  },
-  {
-   "equipe": "Red Bull Racing",
-   "pts": 84,
-   "pun": -6,
-   "grupo": "1"
-  },
-  {
-   "equipe": "Haas",
-   "pts": 80,
-   "pun": 0,
-   "grupo": "2"
-  },
-  {
-   "equipe": "Aston Martin",
-   "pts": 73,
-   "pun": 0,
-   "grupo": "4"
-  },
-  {
-   "equipe": "Racing Bulls",
-   "pts": 53,
-   "pun": 0,
-   "grupo": "3"
-  },
-  {
-   "equipe": "McLaren",
-   "pts": 49,
-   "pun": 0,
-   "grupo": "1"
-  },
-  {
-   "equipe": "Audi",
-   "pts": 0,
-   "pun": 0,
-   "grupo": "3"
-  }
- ],
- "calendario": [
-  {
-   "n": 1,
-   "pista": "Áustria",
-   "data": "2026-11-11",
-   "hora": "21:00",
-   "tipos": [],
-   "status": "realizada"
-  },
-  {
-   "n": 2,
-   "pista": "Espanha",
-   "data": "2026-11-18",
-   "hora": "21:00",
-   "tipos": [],
-   "status": "realizada"
-  },
-  {
-   "n": 3,
-   "pista": "Grã-Bretanha",
-   "data": "2026-11-25",
-   "hora": "21:00",
-   "tipos": [],
-   "status": "realizada"
-  },
-  {
-   "n": 4,
-   "pista": "Arábia Saudita",
-   "data": "2026-12-09",
-   "hora": "21:00",
-   "tipos": [],
-   "status": "realizada"
-  },
-  {
-   "n": 5,
-   "pista": "Austrália",
-   "data": "2026-12-16",
-   "hora": "21:00",
-   "tipos": [],
-   "status": "proxima"
-  },
-  {
-   "n": 6,
-   "pista": "Miami",
-   "data": "2026-12-23",
-   "hora": "21:00",
-   "tipos": [],
-   "status": "futura"
-  },
-  {
-   "n": 7,
-   "pista": "Abu Dhabi",
-   "data": "2027-01-13",
-   "hora": "21:00",
-   "tipos": [],
-   "status": "futura"
-  },
-  {
-   "n": 8,
-   "pista": "Bélgica",
-   "data": "2027-01-20",
-   "hora": "21:00",
-   "tipos": [],
-   "status": "futura",
-   "observacao": "Última etapa da temporada."
-  }
- ]
+  "id": "mc1t20",
+  "nome": "Modo Carreira 1 (T20)",
+  "atualizado_em": "2026-12-16",
+  "encerrado": false,
+  "fonte_dados": "Formula Game Companion (pontos). Grupos pelo regulamento do Modo Carreira (item 3.3).",
+  "pilotos": [
+    {
+      "nome": "Camilo",
+      "grupo": "1",
+      "equipe": "Ferrari",
+      "pts": 95,
+      "pun": 0
+    },
+    {
+      "nome": "Pilpro",
+      "grupo": "2",
+      "equipe": "Alpine",
+      "pts": 80,
+      "pun": 0
+    },
+    {
+      "nome": "Matheus Gregório",
+      "grupo": "1",
+      "equipe": "Mercedes",
+      "pts": 70,
+      "pun": 0
+    },
+    {
+      "nome": "Luca",
+      "grupo": "1",
+      "equipe": "Mercedes",
+      "pts": 69,
+      "pun": 0
+    },
+    {
+      "nome": "Jefferson Marchi",
+      "grupo": "3",
+      "equipe": "Williams",
+      "pts": 68,
+      "pun": 0
+    },
+    {
+      "nome": "Soares",
+      "grupo": "2",
+      "equipe": "Haas",
+      "pts": 67,
+      "pun": 0
+    },
+    {
+      "nome": "Daniel Requena",
+      "grupo": "3",
+      "equipe": "Racing Bulls",
+      "pts": 63,
+      "pun": 0
+    },
+    {
+      "nome": "Lucas Lolu",
+      "grupo": "2",
+      "equipe": "Alpine",
+      "pts": 62,
+      "pun": 0
+    },
+    {
+      "nome": "Rafa Hulk",
+      "grupo": "3",
+      "equipe": "Williams",
+      "pts": 61,
+      "pun": 0
+    },
+    {
+      "nome": "Zanon",
+      "grupo": "1",
+      "equipe": "Red Bull Racing",
+      "pts": 60,
+      "pun": 0
+    },
+    {
+      "nome": "Fabinho Luz",
+      "grupo": "4",
+      "equipe": "Cadillac",
+      "pts": 59,
+      "pun": 0
+    },
+    {
+      "nome": "Phep",
+      "grupo": "1",
+      "equipe": "Red Bull Racing",
+      "pts": 59,
+      "pun": -6
+    },
+    {
+      "nome": "Ghost",
+      "grupo": "1",
+      "equipe": "Ferrari",
+      "pts": 51,
+      "pun": 0
+    },
+    {
+      "nome": "Matheus Leão",
+      "grupo": "4",
+      "equipe": "Cadillac",
+      "pts": 47,
+      "pun": 0
+    },
+    {
+      "nome": "Santiago",
+      "grupo": "1",
+      "equipe": "McLaren",
+      "pts": 39,
+      "pun": 0
+    },
+    {
+      "nome": "Gomes",
+      "grupo": "4",
+      "equipe": "Aston Martin",
+      "pts": 29,
+      "pun": 0
+    },
+    {
+      "nome": "Ricardo Garcia",
+      "grupo": "3",
+      "equipe": "Racing Bulls",
+      "pts": 15,
+      "pun": 0
+    },
+    {
+      "nome": "Marcelo Darksid",
+      "grupo": "2",
+      "equipe": "Haas",
+      "pts": 12,
+      "pun": 0
+    },
+    {
+      "nome": "Menezes",
+      "grupo": "4",
+      "equipe": "Aston Martin",
+      "pts": 11,
+      "pun": 0
+    },
+    {
+      "nome": "Will Tefé",
+      "grupo": "1",
+      "equipe": "McLaren",
+      "pts": 10,
+      "pun": 0
+    },
+    {
+      "nome": "Daan",
+      "grupo": "3",
+      "equipe": "Audi",
+      "pts": 0,
+      "pun": 0
+    },
+    {
+      "nome": "Dr Rafael",
+      "grupo": "3",
+      "equipe": "Audi",
+      "pts": 0,
+      "pun": 0
+    }
+  ],
+  "construtores": [
+    {
+      "equipe": "Alpine",
+      "pts": 157,
+      "pun": 0,
+      "grupo": "2"
+    },
+    {
+      "equipe": "Mercedes",
+      "pts": 151,
+      "pun": 0,
+      "grupo": "1"
+    },
+    {
+      "equipe": "Williams",
+      "pts": 129,
+      "pun": 0,
+      "grupo": "3"
+    },
+    {
+      "equipe": "Ferrari",
+      "pts": 120,
+      "pun": 0,
+      "grupo": "1"
+    },
+    {
+      "equipe": "Red Bull Racing",
+      "pts": 119,
+      "pun": -6,
+      "grupo": "1"
+    },
+    {
+      "equipe": "Cadillac",
+      "pts": 119,
+      "pun": 0,
+      "grupo": "4"
+    },
+    {
+      "equipe": "Aston Martin",
+      "pts": 100,
+      "pun": 0,
+      "grupo": "4"
+    },
+    {
+      "equipe": "Haas",
+      "pts": 97,
+      "pun": 0,
+      "grupo": "2"
+    },
+    {
+      "equipe": "Racing Bulls",
+      "pts": 78,
+      "pun": 0,
+      "grupo": "3"
+    },
+    {
+      "equipe": "McLaren",
+      "pts": 49,
+      "pun": 0,
+      "grupo": "1"
+    },
+    {
+      "equipe": "Audi",
+      "pts": 0,
+      "pun": 0,
+      "grupo": "3"
+    }
+  ],
+  "calendario": [
+    {
+      "n": 1,
+      "pista": "Áustria",
+      "data": "2026-11-11",
+      "hora": "21:00",
+      "tipos": [],
+      "status": "realizada"
+    },
+    {
+      "n": 2,
+      "pista": "Espanha",
+      "data": "2026-11-18",
+      "hora": "21:00",
+      "tipos": [],
+      "status": "realizada"
+    },
+    {
+      "n": 3,
+      "pista": "Grã-Bretanha",
+      "data": "2026-11-25",
+      "hora": "21:00",
+      "tipos": [],
+      "status": "realizada"
+    },
+    {
+      "n": 4,
+      "pista": "Arábia Saudita",
+      "data": "2026-12-09",
+      "hora": "21:00",
+      "tipos": [],
+      "status": "realizada"
+    },
+    {
+      "n": 5,
+      "pista": "Austrália",
+      "data": "2026-12-16",
+      "hora": "21:00",
+      "tipos": [],
+      "status": "realizada"
+    },
+    {
+      "n": 6,
+      "pista": "Miami",
+      "data": "2026-12-23",
+      "hora": "21:00",
+      "tipos": [],
+      "status": "proxima"
+    },
+    {
+      "n": 7,
+      "pista": "Abu Dhabi",
+      "data": "2027-01-13",
+      "hora": "21:00",
+      "tipos": [],
+      "status": "futura"
+    },
+    {
+      "n": 8,
+      "pista": "Bélgica",
+      "data": "2027-01-20",
+      "hora": "21:00",
+      "tipos": [],
+      "status": "futura",
+      "observacao": "Última etapa da temporada."
+    }
+  ]
 }
