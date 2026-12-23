@@ -60,5 +60,29 @@
     ],
     "resultado": [],
     "publicar_em": "2026-12-24T12:00:00-03:00"
+  },
+  {
+    "id": "2026-12-27-como-funciona-o-lastro-dps",
+    "tipo": "jornal",
+    "campeonato": null,
+    "data": "2026-12-27",
+    "autor": "Redação DPS",
+    "capa": false,
+    "titulo": "Como funciona o lastro na DPS: por que o líder pega o pior carro",
+    "linha_fina": "Em etapas com lastro, quem lidera corre com o pior carro do grid e quem está no fim da tabela corre com o melhor. Entenda a regra, a ordem dos carros e o erro que pode custar uma desclassificação.",
+    "corpo": [
+      "Se você já viu um líder de campeonato largar com um carro que parece de outra categoria e um piloto do fim da tabela voando na frente, você viu o lastro em ação. Na DPS, ele é uma das regras que mais despertam curiosidade, e também a que mais dá dúvida a quem está chegando. Este texto explica, de forma simples, como o lastro funciona no Mundial DPS 2026, por que ele existe e o que o piloto precisa fazer para não cair em nenhuma pegadinha. Tudo aqui vem do regulamento da liga",
+      "A ideia em uma frase. Em etapas com lastro, quem está na frente do campeonato corre com o pior carro do grid, e quem está lá atrás corre com o melhor. É um handicap: a tabela de classificação define quem ganha vantagem e quem fica com a desvantagem. O regulamento descreve exatamente isso: o líder do campeonato pega o pior carro e o último colocado pega o melhor.",
+      "Por que existe. Em uma liga com pilotos de níveis diferentes, o carro bom sempre vai para quem já é rápido, e a corrida fica previsível. O lastro empurra o pelotão para mais perto: o líder precisa se esforçar mais, e quem está atrás ganha uma ajuda do carro. Não é garantia de nada. Um piloto muito bom ainda pode vencer com o pior carro, e um carro forte não resolve um erro na primeira curva. O que muda é o desenho da corrida: mais ultrapassagens, mais estratégia e menos procissão.",
+      "Como os carros são ordenados. A distribuição dos carros segue a ordem de força do próprio jogo, aquela que aparece na tela do modo carreira do F1, do mais forte ao mais fraco. Se a EA mudar essa ordem em uma atualização, o regulamento prevê que a liga adote a nova distribuição imediatamente. Na configuração usada na temporada de 2026, a ordem dos carros, do pior para o melhor, é: Aston Martin, Cadillac, Visa Cash (RB), Audi, Haas, Alpine, Red Bull, McLaren, Ferrari e Mercedes. São dois pilotos por carro.",
+      "Como o piloto entra nessa fila. A ordem é decidida pela classificação do campeonato: quem tem mais pontos fica nas primeiras posições da fila e pega os carros do início da lista, os mais fracos. Os pontos usados são os do Formula Game Companion, o aplicativo oficial de tabela da liga. Punições não entram nessa conta: o lastro considera os pontos conquistados na pista. Em caso de empate em pontos, valem os critérios de desempate do regulamento: mais vitórias, mais presenças, mais poles e mais voltas mais rápidas, nessa ordem.",
+      "Nem toda etapa tem lastro. O regulamento diz que existem etapas que adotam o sistema e outras que não. O calendário divulgado no grupo de pilotos mostra quais são, e há também etapas de desempenho igual, em que os carros são os mesmos para todos. Nessas, a escolha dos carros é feita na pré-temporada: o piloto do grupo D com a melhor volta no treino livre escolhe duas equipes de F1 para a sua equipe, o segundo melhor escolhe outras duas, e assim por diante. Na última etapa do ano, por exemplo, o lastro não costuma valer, mas o calendário oficial é quem manda.",
+      "Antes da corrida. Quando a etapa tem lastro, a tabela do lastro é divulgada para os pilotos antes do evento, com o carro de cada um. Confira o seu com atenção. O motivo é sério: pelo regulamento, quem escolhe o carro errado na montagem do lobby em uma corrida com lastro é desclassificado da prova, não importa em que posição chegue, e ainda leva um Race Ban na etapa seguinte em que participar. Portanto, olhe duas vezes antes de confirmar o carro.",
+      "Efeito na estratégia. Para quem lidera, o lastro significa aceitar o carro ruim sem desespero: pontuar com regularidade é mais importante do que forçar uma ultrapassagem impossível na primeira volta. Para quem está atrás, o carro melhor é uma chance real, mas ela se desperdiça na largada ou em um toque. O ideal de qualquer um é o mesmo: terminar a corrida, porque quem abandona perde as duas coisas, a posição e os pontos.",
+      "Perguntas frequentes. O lastro vale para os dois campeonatos? Ele é descrito no regulamento do Mundial, e o Elite tem calendário próprio, também com etapas com e sem lastro. Quem vai mudando de posição na tabela muda de carro? Sim, a cada etapa com lastro a fila é refeita com a classificação atual. E se eu ficar em dúvida? Pergunte à direção antes da corrida, pelo canal oficial.",
+      "Resumindo: líder, carro pior; lanterna, carro melhor; pontos do FGC definem a fila; confira o carro antes de entrar no lobby. Para ver o lastro da próxima etapa, abra a página Lastro aqui no portal, e para os detalhes das regras, leia o regulamento completo."
+    ],
+    "resultado": [],
+    "publicar_em": "2026-12-27T12:00:00-03:00"
   }
 ]
